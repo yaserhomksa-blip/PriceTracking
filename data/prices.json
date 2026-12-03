@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:15+03:00",
+  "updated": "2026-12-03T08:21+03:00",
   "items": {
     "Ocean Spray Cranberry No Sugar Added 1L": {
       "danube": {
@@ -19,11 +19,7 @@
         "status": "unreachable"
       },
       "lulu": {
-        "status": "found",
-        "price": 13.9,
-        "old_price": null,
-        "product": "Ocean Spray No Added Sugar Cranberry Drink 1 Litre",
-        "url": null
+        "status": "not_found"
       },
       "ninja": {
         "status": "not_found"
