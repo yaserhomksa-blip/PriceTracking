@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:21+03:00",
+  "updated": "2026-12-04T16:47+03:00",
   "items": {
     "Ocean Spray Cranberry No Sugar Added 1L": {
       "danube": {
@@ -45,7 +45,7 @@
         "price": 27.99,
         "old_price": null,
         "product": "Dari Frozen Raspberries 350g",
-        "url": null
+        "url": "https://panda.sa/en/p/dari-frozen-raspberries-350g-50399"
       },
       "carrefour": {
         "status": "unreachable"
@@ -73,7 +73,7 @@
         "price": 33.99,
         "old_price": null,
         "product": "Goody Natural Peanut Butter No Sugar Added 454g",
-        "url": null
+        "url": "https://panda.sa/en/p/goody-natural-peanut-butter-no-sugar-added-454g-161722"
       },
       "carrefour": {
         "status": "unreachable"
@@ -105,7 +105,7 @@
         "price": 33.99,
         "old_price": null,
         "product": "Goody Natural Peanut Butter No Sugar Added 454g",
-        "url": null
+        "url": "https://panda.sa/en/p/goody-natural-peanut-butter-no-sugar-added-454g-161722"
       },
       "carrefour": {
         "status": "unreachable"
