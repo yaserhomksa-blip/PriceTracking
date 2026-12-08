@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:19+03:00",
+  "updated": "2026-12-08T17:24+03:00",
   "items": {
     "Ocean Spray Cranberry No Sugar Added 1L": {
       "danube": {
@@ -19,7 +19,11 @@
         "status": "unreachable"
       },
       "lulu": {
-        "status": "not_found"
+        "status": "found",
+        "price": 13.9,
+        "old_price": null,
+        "product": "Ocean Spray No Added Sugar Cranberry Drink 1 Litre",
+        "url": null
       },
       "ninja": {
         "status": "not_found"
@@ -35,7 +39,7 @@
       },
       "tamimi": {
         "status": "found",
-        "price": 32.95,
+        "price": 31.5,
         "old_price": null,
         "product": "Raspberry",
         "url": "https://shop.tamimimarkets.com/en/product/raspberry-26"
@@ -55,7 +59,7 @@
         "price": 25.7,
         "old_price": null,
         "product": "Dari Frozen Raspberry 350 g",
-        "url": null
+        "url": "https://gcc.luluhypermarket.com/en-sa/dari-frozen-raspberry-350-g/p/1710223"
       },
       "ninja": {
         "status": "not_found"
