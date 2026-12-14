@@ -13,13 +13,13 @@
         },
         "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Ocean Spray Cranberry Mixed Fruit Drink No Sugar Added 1L  18.50 19 pts Out of Stock Ocean Spray Zero Sugar Cranberry Juice Drink is made with real fruit juice, delivering the crisp, refreshing taste of cranberries with no added sugar. C",
         "json_urls": [
+          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1797275321065",
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=danube.sa&ceid=250d2081-32bb-428f-8457-5f6b596891fc",
-          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1797183361923",
           "https://cdn.tamara.co/widget-v2/assets/en.6d3177ae.json",
-          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1797183362021",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=023d13c4fac06f76",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1552&s=0&ref=https://danube.sa/en/products/ocean-spra"
+          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1797275321222",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=danube.sa&ceid=e12f36bb-8e35-4c94-91f1-0dd8bc028b2a&page_v",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=2126&s=0&ref=https://danube.sa/en/products/ocean-spra",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=0c7c82180c001606"
         ],
         "products_seen": 1
       }
@@ -163,10 +163,10 @@
         "title": "Shop Ocean spray cranberry Online | Panda KSA",
         "page_start": "Express Scheduled Click & Collect Card Store English Delivery Your address Welcome Login / Signup Shop Ocean spray cranberry Ocean spray cranberry 31 Products Found 1.89 L Ocean Spray 100% Cranberry Pineapple Juice 1.89L Juices 49.99 1 450 mL Jif Hygienic Foam Kitchen Spray Ocean Breeze 450ml Cl",
         "json_urls": [
-          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://panda.sa/api/interactions",
-          "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
+          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
+          "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://api.iconify.design/mdi.json?icons=cart%2Cheart-outline%2Cminus%2Cplus"
         ],
         "all_products": [],
@@ -235,10 +235,10 @@
         "title": "Shop Ocean spray Online | Panda KSA",
         "page_start": "Express Scheduled Click & Collect Card Store English Delivery Your address Welcome Login / Signup Shop Ocean spray Ocean spray 31 Products Found 1.89 L Ocean Spray 100% Cranberry Pineapple Juice 1.89L Juices 49.99 1 450 mL Jif Hygienic Foam Kitchen Spray Ocean Breeze 450ml Cleaning 20.99 1 150",
         "json_urls": [
-          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://panda.sa/api/interactions",
-          "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
+          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
+          "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
           "https://api.iconify.design/mdi.json?icons=cart%2Cheart-outline%2Cminus%2Cplus"
         ],
         "all_products": [],
@@ -271,9 +271,9 @@
         "title": "Shop Cranberry no sugar Online | Panda KSA",
         "page_start": "Express Scheduled Click & Collect Card Store English Delivery Your address Welcome Login / Signup Shop Cranberry no sugar Cranberry no sugar 31 Products Found 40% Off 500 gm SIS Icing Sugar 500g Sugar & Sweeteners 14.99 8.99 1 15% Off 1 kg Al Osra Brown Sugar Fine 1kg Sugar & Sweeteners 11.5 ",
         "json_urls": [
-          "https://panda.sa/api/interactions",
           "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
+          "https://panda.sa/api/interactions",
           "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://api.iconify.design/mdi.json?icons=cart%2Cheart-outline%2Cminus%2Cplus"
         ],
@@ -325,9 +325,9 @@
         "title": "Shop Ocean spray cranberry Online | Panda KSA",
         "page_start": "Express Scheduled Click & Collect Card Store English Delivery Your address Welcome Login / Signup Shop Ocean spray cranberry Ocean spray cranberry 31 Products Found 1.89 L Ocean Spray 100% Cranberry Pineapple Juice 1.89L Juices 49.99 1 450 mL Jif Hygienic Foam Kitchen Spray Ocean Breeze 450ml Cl",
         "json_urls": [
-          "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://panda.sa/api/interactions",
           "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
+          "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://panda.sa/api/interactions",
           "https://api.iconify.design/mdi.json?icons=cart%2Cheart-outline%2Cminus%2Cplus",
           "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right"
@@ -418,86 +418,347 @@
         "url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=ocean+spray+cranberry",
         "status": 200,
         "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=ocean+spray+cranberry",
-        "title": "Attention Required! | Cloudflare",
-        "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
+        "title": "ocean spray cranberry | LuLu KSA",
+        "page_start": "HYPERMARKET MINUTES Search for \"Anything\" Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Eau de Parfum (86) Hair Oil (80) Men's Anti-Perspirant (75) Anti-Perspirant (63) Hair Cream (49) View All Brand ABC (1) Adidas (9) Adria",
         "json_urls": [
           "https://gcc.luluhypermarket.com/api/app-config?country=sa",
-          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa"
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/auth/session",
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://gcc.luluhypermarket.com/api/client/list/?search_text=ocean+spray+cranberry&page_size=20",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
+          "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17972757",
+          "https://ph-analytics.luluhypermarket.com/e/"
         ],
-        "all_products": [],
-        "products_seen": 0,
-        "relevant": 0,
+        "all_products": [
+          [
+            "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+            14.15
+          ],
+          [
+            "Ocean Spray Cranberry & Cherry Juice Drink 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray Cranberry & Raspberry Juice Drink 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray Light Cranberry Juice Drink With 2 Other Juices 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray Diet Cranberry & Pomegranate Juice Drink 1.89 Litres",
+            45.1
+          ],
+          [
+            "Ocean Spray The Original Cranberry Juice Cocktail 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray",
+            14.15
+          ],
+          [
+            "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+            14.15
+          ],
+          [
+            "Ocean Spray",
+            1.89
+          ]
+        ],
+        "products_seen": 52,
+        "relevant": 9,
         "matches": 0,
-        "sample_names": []
+        "sample_names": [
+          "Ocean Spray",
+          "Ocean Spray Cranberry & Cherry Juice Drink 1.89 Litres",
+          "Ocean Spray Cranberry & Raspberry Juice Drink 1.89 Litres",
+          "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+          "Ocean Spray Diet Cranberry & Pomegranate Juice Drink 1.89 Litres",
+          "Ocean Spray Light Cranberry Juice Drink With 2 Other Juices 1.89 Litres",
+          "Ocean Spray The Original Cranberry Juice Cocktail 1.89 Litres"
+        ]
       },
       {
         "mode": "url",
         "url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=ocean+spray+no+sugar",
         "status": 200,
         "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=ocean+spray+no+sugar",
-        "title": "Attention Required! | Cloudflare",
-        "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
+        "title": "ocean spray | LuLu KSA",
+        "page_start": "HYPERMARKET MINUTES Search for \"Anything\" Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Eau de Parfum (86) Hair Oil (80) Men's Anti-Perspirant (75) Anti-Perspirant (63) Hair Cream (49) View All Brand ABC (1) Adidas (9) Adria",
         "json_urls": [
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
           "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
-          "https://gcc.luluhypermarket.com/api/auth/session"
+          "https://gcc.luluhypermarket.com/api/auth/session",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://gcc.luluhypermarket.com/api/client/v2/ffc/?options=%7B%22contentType%22%3A%22application%2Fjson%22%7D",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/client/list/?search_text=ocean+spray+no+sugar&page_size=20",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
+          "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17972757",
+          "https://ph-analytics.luluhypermarket.com/e/"
         ],
-        "all_products": [],
-        "products_seen": 0,
-        "relevant": 0,
+        "all_products": [
+          [
+            "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+            14.15
+          ],
+          [
+            "Ocean Spray Cranberry & Cherry Juice Drink 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray Light Cranberry Juice Drink With 2 Other Juices 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray Diet Cranberry & Pomegranate Juice Drink 1.89 Litres",
+            45.1
+          ],
+          [
+            "Ocean Spray Cranberry & Raspberry Juice Drink 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray The Original Cranberry Juice Cocktail 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray",
+            14.15
+          ],
+          [
+            "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+            14.15
+          ],
+          [
+            "Ocean Spray",
+            1.89
+          ]
+        ],
+        "products_seen": 50,
+        "relevant": 9,
         "matches": 0,
-        "sample_names": []
+        "sample_names": [
+          "Ocean Spray",
+          "Ocean Spray Cranberry & Cherry Juice Drink 1.89 Litres",
+          "Ocean Spray Cranberry & Raspberry Juice Drink 1.89 Litres",
+          "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+          "Ocean Spray Diet Cranberry & Pomegranate Juice Drink 1.89 Litres",
+          "Ocean Spray Light Cranberry Juice Drink With 2 Other Juices 1.89 Litres",
+          "Ocean Spray The Original Cranberry Juice Cocktail 1.89 Litres"
+        ]
       },
       {
         "mode": "url",
         "url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=ocean+spray",
         "status": 200,
         "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=ocean+spray",
-        "title": "Attention Required! | Cloudflare",
-        "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
+        "title": "ocean spray | LuLu KSA",
+        "page_start": "HYPERMARKET MINUTES Search for \"Anything\" Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Eau de Parfum (86) Hair Oil (80) Men's Anti-Perspirant (75) Anti-Perspirant (63) Hair Cream (49) View All Brand ABC (1) Adidas (9) Adria",
         "json_urls": [
-          "https://gcc.luluhypermarket.com/api/auth/session"
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/auth/session",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/client/list/?search_text=ocean+spray&page_size=20",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
+          "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17972757",
+          "https://ph-analytics.luluhypermarket.com/e/"
         ],
-        "all_products": [],
-        "products_seen": 0,
-        "relevant": 0,
+        "all_products": [
+          [
+            "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+            14.15
+          ],
+          [
+            "Ocean Spray Cranberry & Cherry Juice Drink 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray Light Cranberry Juice Drink With 2 Other Juices 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray Diet Cranberry & Pomegranate Juice Drink 1.89 Litres",
+            45.1
+          ],
+          [
+            "Ocean Spray Cranberry & Raspberry Juice Drink 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray The Original Cranberry Juice Cocktail 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray",
+            14.15
+          ],
+          [
+            "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+            14.15
+          ],
+          [
+            "Ocean Spray",
+            1.89
+          ]
+        ],
+        "products_seen": 50,
+        "relevant": 9,
         "matches": 0,
-        "sample_names": []
+        "sample_names": [
+          "Ocean Spray",
+          "Ocean Spray Cranberry & Cherry Juice Drink 1.89 Litres",
+          "Ocean Spray Cranberry & Raspberry Juice Drink 1.89 Litres",
+          "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+          "Ocean Spray Diet Cranberry & Pomegranate Juice Drink 1.89 Litres",
+          "Ocean Spray Light Cranberry Juice Drink With 2 Other Juices 1.89 Litres",
+          "Ocean Spray The Original Cranberry Juice Cocktail 1.89 Litres"
+        ]
       },
       {
         "mode": "url",
         "url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=cranberry+no+sugar",
         "status": 200,
         "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=cranberry+no+sugar",
-        "title": "Attention Required! | Cloudflare",
-        "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
+        "title": "cranberry | LuLu KSA",
+        "page_start": "HYPERMARKET MINUTES Search for \"Anything\" Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Long Life Juices (8) Cookies (3) Granola (2) Non Alcoholic Beer (1) Berries (1) View All Brand Ardo (1) Carman's (1) Dorset (1) Fresh (1",
         "json_urls": [
-          "https://gcc.luluhypermarket.com/api/auth/session"
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/auth/session",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/client/list/?search_text=cranberry+no+sugar&page_size=20",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
+          "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17972758",
+          "https://ph-analytics.luluhypermarket.com/e/"
         ],
-        "all_products": [],
-        "products_seen": 0,
-        "relevant": 0,
+        "all_products": [
+          [
+            "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+            14.15
+          ],
+          [
+            "Ocean Spray Cranberry & Cherry Juice Drink 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray Light Cranberry Juice Drink With 2 Other Juices 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray Diet Cranberry & Pomegranate Juice Drink 1.89 Litres",
+            45.1
+          ],
+          [
+            "Ocean Spray Cranberry & Raspberry Juice Drink 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray The Original Cranberry Juice Cocktail 1.89 Litres",
+            38.3
+          ],
+          [
+            "Ocean Spray",
+            14.15
+          ],
+          [
+            "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+            14.15
+          ],
+          [
+            "Ocean Spray",
+            1.89
+          ]
+        ],
+        "products_seen": 57,
+        "relevant": 9,
         "matches": 0,
-        "sample_names": []
+        "sample_names": [
+          "Ocean Spray",
+          "Ocean Spray Cranberry & Cherry Juice Drink 1.89 Litres",
+          "Ocean Spray Cranberry & Raspberry Juice Drink 1.89 Litres",
+          "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+          "Ocean Spray Diet Cranberry & Pomegranate Juice Drink 1.89 Litres",
+          "Ocean Spray Light Cranberry Juice Drink With 2 Other Juices 1.89 Litres",
+          "Ocean Spray The Original Cranberry Juice Cocktail 1.89 Litres"
+        ]
       },
       {
         "mode": "box",
         "url": "https://gcc.luluhypermarket.com/en-sa",
         "status": 200,
-        "inputs": [],
-        "error": "no search box found",
-        "final_url": "https://gcc.luluhypermarket.com/en-sa/",
-        "title": "Attention Required! | Cloudflare",
-        "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
+        "inputs": [
+          [
+            "text",
+            "",
+            "header-v2-search",
+            "Search for",
+            "h-full w-full bg-transparent pe-v2-s ps-",
+            true
+          ]
+        ],
+        "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=ocean+spray+cranberry",
+        "title": "Best Online Store for Groceries, Fresh foods ,Electronics & Mobiles with free delivery",
+        "page_start": "HYPERMARKET MINUTES Search for \"Anything\" Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Eau de Parfum (86) Hair Oil (80) Men's Anti-Perspirant (75) Anti-Perspirant (63) Hair Cream (49) View All Brand ABC (1) Adidas (9) Adria",
         "json_urls": [
           "https://gcc.luluhypermarket.com/api/auth/session",
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://gcc.luluhypermarket.com/api/client/v2/ffc/?options=%7B%22contentType%22%3A%22application%2Fjson%22%7D",
+          "https://ph-analytics.luluhypermarket.com/e/",
           "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
-          "https://gcc.luluhypermarket.com/api/app-config?country=sa"
+          "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
+          "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17972758",
+          "https://gcc.luluhypermarket.com/api/client/autocomplete/v2/?search_text=ocean+spray+cranberry&store_id=3734&locale=en&country=SA",
+          "https://gcc.luluhypermarket.com/api/client/autocomplete/v2/?search_text=ocean+spray+cranberry&store_id=3734&locale=en&country=SA",
+          "https://gcc.luluhypermarket.com/api/search-redirection?search_text=ocean+spray+cranberry",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://gcc.luluhypermarket.com/api/auth/session",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://st-eu.dynamicyield.com/spa/json?sec=9882999&ref=&scriptVersion=2.106.0&id=3377700680102854822&jsession=o8p60w3mjgowpn7ocx54vln60y4rnsd9&isSesNew=false&l",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
+          "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17972758",
+          "https://ph-analytics.luluhypermarket.com/e/"
         ],
-        "all_products": [],
-        "products_seen": 0,
-        "relevant": 0,
+        "all_products": [
+          [
+            "Ocean Spray",
+            14.15
+          ],
+          [
+            "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+            14.15
+          ],
+          [
+            "Ocean Spray",
+            1.89
+          ]
+        ],
+        "products_seen": 32,
+        "relevant": 3,
         "matches": 0,
-        "sample_names": []
+        "sample_names": [
+          "Ocean Spray",
+          "Ocean Spray Cranberry Classic Juice Drink 1 Litre"
+        ]
       }
     ],
     "ninja": [
@@ -507,19 +768,19 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=ocean+spray+cranberry",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Best Offers Cleaning and Laundry Juices Family Pack Oil Sprays Jam Nuts & Seeds Intimate Care & Hygiene Hair Colorant Dried Fruits Juices Hair Care Dry Food Pets Grooming Halawa & Jam Cleaning & Laundry Oil Sprays Toilet Cleansers Kitche",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Hair Care Personal Care Ghee & butter Juices Nuts, Dried Fruits & Seeds Malt Drinks Multi Pack Hair Styling Hair Treatments Face Care Hair Oils & Serums Makeup And Accessories Mehbaj Cleaning & Laundry Treats Wet Food Body Mist Glass Cle",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=272262590&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=754387060&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://api.ipify.org/?format=json",
           "https://api64.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797183822696&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797275874397&dep=2%2CPAGE_LOAD",
           "https://graphql.ananinja.com/graphql",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T20%3A43%3A43.554Z%2B0300&sent_at=2026-12-13T20%3A43%3A45."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A17%3A56.053Z%2B0300&sent_at=2026-12-14T22%3A17%3A58."
         ],
         "all_products": [
           [
@@ -540,19 +801,19 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=ocean+spray+no+sugar",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Baby Care Bread & Bakery Hair & Skin Care Home Textiles & Clothing Personal Care Pet Food & Supplies Vitamins & Supplements Lips Makeup Skin Care Skin Care Bread & Bakery Yoghurt & Fresh Milk Lip Care Skin Care Baby Bath Home Textiles & ",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Ghee & butter Baby Bath Baby Food & Cereals Cleaning & Laundry Wet Food Iced Coffee Glass Cleansers Pest Control Floor Cleansers & Disinfectants Colored Lenses Al-Bustan Personal Care Hair Care Pets Grooming Coffee Breakfast Cereals Coff",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=801590719&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=281166218&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
-          "https://api.ipify.org/?format=json",
           "https://api64.ipify.org/?format=json",
+          "https://api.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797183850051&dep=2%2CPAGE_LOAD",
           "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797275901797&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T20%3A44%3A11.625Z%2B0300&sent_at=2026-12-13T20%3A44%3A13."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A18%3A23.112Z%2B0300&sent_at=2026-12-14T22%3A18%3A25."
         ],
         "all_products": [
           [
@@ -573,19 +834,19 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=ocean+spray",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Hair & Skin Care Home Textiles & Clothing Personal Care Pet Food & Supplies Vitamins & Supplements Makeup Skin Care Skin Care Home Textiles & Clothing Pet Food & Supplies Hair & Skin Care Vitamins & Supplements Ghee & butter Intimate Car",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Hair Styling Hair Treatments Face Care Hair Oils & Serums Makeup And Accessories Cleaning & Laundry Wet Food Body Mist Glass Cleansers Carpet & Furniture Cleansers Pest Control Floor Cleansers & Disinfectants Colored Lenses Personal Care",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=559521755&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=666936273&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://api.ipify.org/?format=json",
           "https://api64.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797183873675&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797275926613&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T20%3A44%3A34.869Z%2B0300&sent_at=2026-12-13T20%3A44%3A36."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A18%3A47.899Z%2B0300&sent_at=2026-12-14T22%3A18%3A49.",
+          "https://graphql.ananinja.com/graphql"
         ],
         "all_products": [
           [
@@ -593,7 +854,7 @@
             10.95
           ]
         ],
-        "products_seen": 238,
+        "products_seen": 240,
         "relevant": 1,
         "matches": 0,
         "sample_names": [
@@ -606,19 +867,19 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=cranberry+no+sugar",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Cereals & Granola Healthy Spreads Iced Coffe & Tea Hydration & Wellness Salty Snacks Sweet Snacks Protein & Cereal Bars Milk Breakfast Juices Single Pack Family Sizes Digestive Biscuits Breakfast and Bakery Breakfast & Bakery Breakfast C",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Body Scrub AXIS-Y Coffee Bags Candles Tint Plumpers Brow Kit Best Offers Pre-Workout & Energy Perfumes EDT EDT Lashes Perfumes Dried Snacks Whiteboard Marker Herbal & Specialty Gluten Free Contact Lenses Baja Protein Rich Milk Multivitam",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=841623631&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=351577176&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
-          "https://api.ipify.org/?format=json",
           "https://api64.ipify.org/?format=json",
+          "https://api.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797183899030&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797275952103&dep=2%2CPAGE_LOAD",
           "https://graphql.ananinja.com/graphql",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T20%3A45%3A00.458Z%2B0300&sent_at=2026-12-13T20%3A45%3A02."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A19%3A13.658Z%2B0300&sent_at=2026-12-14T22%3A19%3A15."
         ],
         "all_products": [
           [
@@ -649,27 +910,27 @@
         ],
         "final_url": "https://ananinja.com/sa/en/product/search?q=ocean%20spray%20cranberry",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Cheese & Milk Hair & Skin Care Home Textiles & Clothing Personal Care Pet Food & Supplies Vitamins & Supplements Makeup Skin Care Skin Care Cheese & Milk Home Textiles & Clothing Pet Food & Supplies Hair & Skin Care Vitamins & Supplement",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Makeup Skin Care Skin Care Cheese & Milk Hair & Skin Care Home Textiles & Clothing Personal Care Cheese & Milk Home Textiles & Clothing Pet Food & Supplies Hair & Skin Care Vitamins & Supplements Pet Food & Supplies Vitamins & Supplement",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=307771912&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=330344614&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://api.ipify.org/?format=json",
           "https://api64.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797183922798&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797275976810&dep=2%2CPAGE_LOAD",
+          "https://graphql.ananinja.com/graphql",
           "https://app.adjust.com/session",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A19%3A38.101Z%2B0300&sent_at=2026-12-14T22%3A19%3A40.",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=330344614&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T20%3A45%3A23.752Z%2B0300&sent_at=2026-12-13T20%3A45%3A25.",
-          "https://api.ipify.org/?format=json",
+          "https://graphql.ananinja.com/graphql",
           "https://api64.ipify.org/?format=json",
+          "https://api.ipify.org/?format=json",
+          "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU16TXpPVGhsT1dZdFpUZGxOeTAwWWpZd0xUbGlPRE10TnpKaVltVmxPR1UwWW1VMw%22%7D&cb=179",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=307771912&appName=ninja-website&environment=default",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU5USTBPVEF5TlRFdE9XWm1NQzAwWWpSbExUazVaREF0TW1RNU5EY3paalkwTkRsag%22%7D&cb=179",
           "https://graphql.ananinja.com/graphql"
         ],
         "all_products": [
@@ -701,13 +962,13 @@
         },
         "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Dari Frozen Raspberry 350g  32.50 33 pts Quantity Add To Cart With Dari Frozen Raspberry, you can shop for Raspberry anytime of the year despite the season. It is packed in such a way that the nutrient value is not altered. RATING No re",
         "json_urls": [
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=danube.sa&ceid=66f686ca-f943-467d-8b6e-21c484ae2c8d",
-          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1797183967146",
+          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1797276027720",
           "https://cdn.tamara.co/widget-v2/assets/en.6d3177ae.json",
-          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1797183967293",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=2780&s=0&ref=https://danube.sa/en/products/rz-byry-tw",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=05ec2dc0fc26abe4",
-          "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true"
+          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1797276027971",
+          "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=danube.sa&ceid=a70a2d6a-d417-4c13-8eec-195675a4d376&page_v",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=2194&s=0&ref=https://danube.sa/en/products/rz-byry-tw",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=6be0e5481393aa91"
         ],
         "products_seen": 1
       }
@@ -781,12 +1042,12 @@
         "title": "Shop Dari raspberry Online | Panda KSA",
         "page_start": "Express Scheduled Click & Collect Card Store English Delivery Your address Welcome Login / Signup Shop Dari raspberry Dari raspberry 31 Products Found 350 gm Dari Frozen Raspberries 350g Fruits & Vegetables 27.99 1 32% Off 2.75 kg Dari Labneh 2.75kg Cheese & Labneh 89.99 60.99 1 28% Off 350 g",
         "json_urls": [
-          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://panda.sa/api/interactions",
+          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
           "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
-          "https://api.iconify.design/mdi.json?icons=cart%2Cchevron-down%2Cheart-outline%2Cminus%2Cplus",
-          "https://api.iconify.design/ic.json?icons=round-arrow-drop-down"
+          "https://api.iconify.design/ic.json?icons=round-arrow-drop-down",
+          "https://api.iconify.design/mdi.json?icons=cart%2Cchevron-down%2Cheart-outline%2Cminus%2Cplus"
         ],
         "all_products": [
           [
@@ -936,18 +1197,19 @@
         },
         "page_start": "HYPERMARKET MINUTES Search for \"Anything\" Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Home > Grocery > Food Cupboard > Frozen Food > Fruits & Vegetables Dari Dari Frozen Raspberry 350 g 25.70 ( Inclusive of VAT ) ADD TO CART Product Highlights Specificati",
         "json_urls": [
-          "https://gcc.luluhypermarket.com/api/auth/session",
-          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
-          "https://gcc.luluhypermarket.com/api/rate-review/product-review-rating/?sku=1710223&status=approved",
-          "https://media.flixcar.com/modular/web-api/d2/14565/6281051007345Z2NjLmx1bHVoeXBlcm1hcmtldC5jb20/t.json?mpn=&ean=6281051007345&distId=14565&iso=d2&flIso=",
-          "https://ph-analytics.luluhypermarket.com/e/",
-          "https://gcc.luluhypermarket.com/api/client/v2/ffc/?options=%7B%22contentType%22%3A%22application%2Fjson%22%7D",
-          "https://availability.loadbee.com/v3/EAN/6281051007345/en_AE?template=default&apiKey=9TJp7BxWvds4ndCTCCrn4J9fkcPH9rz9&__integration=v2026-06-02&payload=eyJyZWYiO",
           "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/rate-review/product-review-rating/?sku=1710223&status=approved",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://gcc.luluhypermarket.com/api/rate-review/product-review/?sku=1710223&status=approved&limit=2",
+          "https://media.flixcar.com/modular/web-api/d2/14565/6281051007345Z2NjLmx1bHVoeXBlcm1hcmtldC5jb20/t.json?mpn=&ean=6281051007345&distId=14565&iso=d2&flIso=",
+          "https://availability.loadbee.com/v3/EAN/6281051007345/en_AE?template=default&apiKey=9TJp7BxWvds4ndCTCCrn4J9fkcPH9rz9&__integration=v2026-06-02&payload=eyJyZWYiO",
           "https://ph-analytics.luluhypermarket.com/e/",
           "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
           "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
-          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17971841",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17972762",
           "https://ph-analytics.luluhypermarket.com/e/"
         ],
         "products_seen": 1
@@ -960,176 +1222,18 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=dari+raspberry",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Frozen Chicken Frozen Meals & Pastries Yoghurt & Labneh Air Fresheners & Fragrance Beverages Frozen Food Beverages Frozen Food Ice Cream Frozen Popsicle Around the world Ice Cream Frozen Fruit & Vegetables Frozen Poultry & Meat Bakery Ic",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Coffee Capsules Baby Food & Cereals Hand Wash Hair Styling Dairy & Eggs Fresh Dairy Malt Drinks Multi Pack Baby Food & Cereals Yoghurt Dairy Dairy Instant Dessert Mixes Instant Dessert Mixes Personal Care Plain Labneh Coffee & Tea & Matc",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=658245830&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=122480650&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://api.ipify.org/?format=json",
           "https://api64.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797184197301&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797276255417&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T20%3A49%3A58.562Z%2B0300&sent_at=2026-12-13T20%3A50%3A00."
-        ],
-        "all_products": [
-          [
-            "Dari BlueBerry Frozen 350 gm",
-            23.95
-          ],
-          [
-            "Dari Very Berry Mix 350 gm",
-            15.95
-          ],
-          [
-            "Dari Chicken Breast Tenderized 1 kg",
-            22.95
-          ],
-          [
-            "Dari Mayonnaise Light 300 ml",
-            9.95
-          ],
-          [
-            "Dari Chicken Breast Tenderized 2 kg",
-            44.95
-          ],
-          [
-            "Dari Mushroom And Truffle Oil 320 gm",
-            19.95
-          ],
-          [
-            "Dari Whole Chicken Frozen 1200 gm",
-            17.95
-          ],
-          [
-            "Dari Chicken Biryani Ready Meal 400 gm",
-            16.95
-          ],
-          [
-            "Dari Puff Pastry 800 gm",
-            20.95
-          ],
-          [
-            "Dari Four Cheese Pizza 320 gm",
-            19.95
-          ],
-          [
-            "Dari Full Fat Labneh 700 gm",
-            15.95
-          ],
-          [
-            "Dari Canned Red Beans Kidney 400 gm",
-            3.95
-          ],
-          [
-            "Dari Low Fat Halloumi Cheese 200 gm",
-            18.95
-          ],
-          [
-            "Dari Whole Chicken Frozen 900 gm",
-            20.95
-          ],
-          [
-            "Dari Labneh 180 gr",
-            7.95
-          ],
-          [
-            "Dari Labneh 375 gm",
-            14.95
-          ],
-          [
-            "Dari Puff Pastry 400 gm",
-            11.95
-          ],
-          [
-            "Dari Medium Frozen Shrimp 400 gm",
-            36.95
-          ],
-          [
-            "Dari Mozarilla Cheese Shredded 450 gr",
-            24.95
-          ],
-          [
-            "Dari Plain Paratha 5 Pcs 400 gm",
-            7.95
-          ],
-          [
-            "Dari Full Fat Halloumi Cheese 200 gm",
-            18.95
-          ],
-          [
-            "Dari Halloumi Cheese With Red Chilli 200 gm",
-            18.95
-          ],
-          [
-            "Dari Peas 400 gm",
-            7.95
-          ],
-          [
-            "Dari Mozarilla Cheese Shreded 180 gr",
-            11.95
-          ]
-        ],
-        "products_seen": 123,
-        "relevant": 24,
-        "matches": 0,
-        "sample_names": [
-          "Dari BlueBerry Frozen 350 gm",
-          "Dari Canned Red Beans Kidney 400 gm",
-          "Dari Chicken Biryani Ready Meal 400 gm",
-          "Dari Chicken Breast Tenderized 1 kg",
-          "Dari Chicken Breast Tenderized 2 kg",
-          "Dari Four Cheese Pizza 320 gm",
-          "Dari Full Fat Halloumi Cheese 200 gm",
-          "Dari Full Fat Labneh 700 gm",
-          "Dari Halloumi Cheese With Red Chilli 200 gm",
-          "Dari Labneh 180 gr",
-          "Dari Labneh 375 gm",
-          "Dari Low Fat Halloumi Cheese 200 gm",
-          "Dari Mayonnaise Light 300 ml",
-          "Dari Medium Frozen Shrimp 400 gm",
-          "Dari Mozarilla Cheese Shredded 450 gr"
-        ]
-      },
-      {
-        "mode": "box",
-        "url": "https://ananinja.com/sa/en",
-        "status": 200,
-        "inputs": [
-          [
-            "text",
-            "",
-            "search",
-            "Search: Apple",
-            "flex rounded-md border border-neutral-20",
-            true
-          ]
-        ],
-        "final_url": "https://ananinja.com/sa/en/product/search?q=dari%20raspberry",
-        "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Protein Bars Organic Breakfast Organic Energy Drinks Single Pack Malt Drinks Single Pack Filled Chocolate Around The World Canned Beans Ready Meals Ready To Eat Car Fresheners Mayonnaise Halawa & Jam Healthy Spreads Sweet Snacks Protein ",
-        "json_urls": [
-          "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=169457129&appName=ninja-website&environment=default",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
-          "https://api.ipify.org/?format=json",
-          "https://api64.ipify.org/?format=json",
-          "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797184223675&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
-          "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T20%3A50%3A24.621Z%2B0300&sent_at=2026-12-13T20%3A50%3A26.",
-          "https://api.ipify.org/?format=json",
-          "https://api64.ipify.org/?format=json",
-          "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU5UUmlOMlE0WWpVdE1HTTRaUzAwTldWakxUbG1OV1l0WlRRd1lUZ3lZVFV3WVdSbA%22%7D&cb=179",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=169457129&appName=ninja-website&environment=default",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A24%3A16.154Z%2B0300&sent_at=2026-12-14T22%3A24%3A18.",
           "https://graphql.ananinja.com/graphql"
         ],
         "all_products": [
@@ -1174,10 +1278,6 @@
             19.95
           ],
           [
-            "Dari Full Fat Labneh 700 gm",
-            15.95
-          ],
-          [
             "Dari Canned Red Beans Kidney 400 gm",
             3.95
           ],
@@ -1188,10 +1288,6 @@
           [
             "Dari Whole Chicken Frozen 900 gm",
             20.95
-          ],
-          [
-            "Dari Labneh 180 gr",
-            7.95
           ],
           [
             "Dari Labneh 375 gm",
@@ -1210,12 +1306,158 @@
             24.95
           ],
           [
+            "Dari Halloumi Cheese With Red Chilli 200 gm",
+            18.95
+          ],
+          [
+            "Dari Peas 400 gm",
+            7.95
+          ],
+          [
+            "Dari Labneh 180 gr",
+            7.95
+          ],
+          [
+            "Dari Mozarilla Cheese Shreded 180 gr",
+            11.95
+          ],
+          [
             "Dari Plain Paratha 5 Pcs 400 gm",
             7.95
           ],
           [
             "Dari Full Fat Halloumi Cheese 200 gm",
             18.95
+          ]
+        ],
+        "products_seen": 123,
+        "relevant": 23,
+        "matches": 0,
+        "sample_names": [
+          "Dari BlueBerry Frozen 350 gm",
+          "Dari Canned Red Beans Kidney 400 gm",
+          "Dari Chicken Biryani Ready Meal 400 gm",
+          "Dari Chicken Breast Tenderized 1 kg",
+          "Dari Chicken Breast Tenderized 2 kg",
+          "Dari Four Cheese Pizza 320 gm",
+          "Dari Full Fat Halloumi Cheese 200 gm",
+          "Dari Halloumi Cheese With Red Chilli 200 gm",
+          "Dari Labneh 180 gr",
+          "Dari Labneh 375 gm",
+          "Dari Low Fat Halloumi Cheese 200 gm",
+          "Dari Mayonnaise Light 300 ml",
+          "Dari Medium Frozen Shrimp 400 gm",
+          "Dari Mozarilla Cheese Shredded 450 gr",
+          "Dari Mozarilla Cheese Shreded 180 gr"
+        ]
+      },
+      {
+        "mode": "box",
+        "url": "https://ananinja.com/sa/en",
+        "status": 200,
+        "inputs": [
+          [
+            "text",
+            "",
+            "search",
+            "Search: Apple",
+            "flex rounded-md border border-neutral-20",
+            true
+          ]
+        ],
+        "final_url": "https://ananinja.com/sa/en/product/search?q=dari%20raspberry",
+        "title": "Ninja 🥷 🚀",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Plain Labneh Coffee & Tea & Matcha Hand Moisturizer Jam Shredded Cheese Cheese Block Labneh Labneh Hair Care Cheese Coffee Halawa & Jam Cream & Labneh Fresh Juices Single Pack Juices Family Pack Baby Food & Cereals Hand Wash Hair Styling",
+        "json_urls": [
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=37497084&appName=ninja-website&environment=default",
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
+          "https://api.ipify.org/?format=json",
+          "https://api64.ipify.org/?format=json",
+          "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797276280241&dep=2%2CPAGE_LOAD",
+          "https://app.adjust.com/session",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A24%3A41.115Z%2B0300&sent_at=2026-12-14T22%3A24%3A43.",
+          "https://api64.ipify.org/?format=json",
+          "https://api.ipify.org/?format=json",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=37497084&appName=ninja-website&environment=default",
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
+          "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
+          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPVpHUXlNbVF4WXprdE56ZzJaUzAwT1RSaUxUbGhPV0l0TVRVM01EVTBNRGhpT1RjMg%22%7D&cb=179",
+          "https://graphql.ananinja.com/graphql"
+        ],
+        "all_products": [
+          [
+            "Dari BlueBerry Frozen 350 gm",
+            23.95
+          ],
+          [
+            "Dari Very Berry Mix 350 gm",
+            15.95
+          ],
+          [
+            "Dari Chicken Breast Tenderized 1 kg",
+            22.95
+          ],
+          [
+            "Dari Mayonnaise Light 300 ml",
+            9.95
+          ],
+          [
+            "Dari Chicken Breast Tenderized 2 kg",
+            44.95
+          ],
+          [
+            "Dari Mushroom And Truffle Oil 320 gm",
+            19.95
+          ],
+          [
+            "Dari Whole Chicken Frozen 1200 gm",
+            17.95
+          ],
+          [
+            "Dari Chicken Biryani Ready Meal 400 gm",
+            16.95
+          ],
+          [
+            "Dari Puff Pastry 800 gm",
+            20.95
+          ],
+          [
+            "Dari Four Cheese Pizza 320 gm",
+            19.95
+          ],
+          [
+            "Dari Canned Red Beans Kidney 400 gm",
+            3.95
+          ],
+          [
+            "Dari Low Fat Halloumi Cheese 200 gm",
+            18.95
+          ],
+          [
+            "Dari Whole Chicken Frozen 900 gm",
+            20.95
+          ],
+          [
+            "Dari Labneh 375 gm",
+            14.95
+          ],
+          [
+            "Dari Puff Pastry 400 gm",
+            11.95
+          ],
+          [
+            "Dari Medium Frozen Shrimp 400 gm",
+            36.95
+          ],
+          [
+            "Dari Mozarilla Cheese Shredded 450 gr",
+            24.95
           ],
           [
             "Dari Halloumi Cheese With Red Chilli 200 gm",
@@ -1226,12 +1468,24 @@
             7.95
           ],
           [
+            "Dari Labneh 180 gr",
+            7.95
+          ],
+          [
             "Dari Mozarilla Cheese Shreded 180 gr",
             11.95
+          ],
+          [
+            "Dari Plain Paratha 5 Pcs 400 gm",
+            7.95
+          ],
+          [
+            "Dari Full Fat Halloumi Cheese 200 gm",
+            18.95
           ]
         ],
         "products_seen": 123,
-        "relevant": 24,
+        "relevant": 23,
         "matches": 0,
         "sample_names": [
           "Dari BlueBerry Frozen 350 gm",
@@ -1241,14 +1495,14 @@
           "Dari Chicken Breast Tenderized 2 kg",
           "Dari Four Cheese Pizza 320 gm",
           "Dari Full Fat Halloumi Cheese 200 gm",
-          "Dari Full Fat Labneh 700 gm",
           "Dari Halloumi Cheese With Red Chilli 200 gm",
           "Dari Labneh 180 gr",
           "Dari Labneh 375 gm",
           "Dari Low Fat Halloumi Cheese 200 gm",
           "Dari Mayonnaise Light 300 ml",
           "Dari Medium Frozen Shrimp 400 gm",
-          "Dari Mozarilla Cheese Shredded 450 gr"
+          "Dari Mozarilla Cheese Shredded 450 gr",
+          "Dari Mozarilla Cheese Shreded 180 gr"
         ]
       }
     ]
@@ -1264,10 +1518,10 @@
         "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By BigBag (2) Chefz (33) Departments (42) Doos (30) Hungerstation (19) Jahez V2 (33) Mrsool (4) Mrsool V2 (11) Recommended Products (1) Price  0.00 -  8.00  8.00 -  16.00  16.00 -  24.00  24.00 -  32.00",
         "json_urls": [
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=074dd689-24ba-49e9-9e53-53042c3ef22d",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=0dbf30f563dfb3a8",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=edc05bf4-72da-425f-9b19-274701e01ba8&pa",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=add6e43a9b9a2561",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1724&s=0&ref=https://www.danube.sa/en/search&ptid=8ad",
           "https://1d2iewlqad-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20vanilla%20JavaScript%20(lite)%203.27.0%3Binstantsearch.js%202.10.3%3BJS%2",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1407&s=0&ref=https://www.danube.sa/en/search&ptid=735",
           "https://www.danube.sa/en/store_selector"
         ],
         "all_products": [
@@ -1291,11 +1545,11 @@
         "title": "Danube - Danube",
         "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By Chefz (6) Departments (6) Doos (6) Hungerstation (3) Jahez V2 (6) Mrsool (2) Mrsool V2 (3) Price  0.00 -  16.00  16.00 -  19.00  19.00 -  22.00  22.00 -  25.00  25.00 -  28.00  28.00 or greater",
         "json_urls": [
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=5f8b08b2-21f0-443a-a53e-eed02eb6ef0f",
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=f03df9ce3d4d0532",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=da03dbac-8dd7-4de1-b36e-24d7f764cc45&pa",
           "https://1d2iewlqad-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20vanilla%20JavaScript%20(lite)%203.27.0%3Binstantsearch.js%202.10.3%3BJS%2",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1246&s=0&ref=https://www.danube.sa/en/search&ptid=a0a",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=ceff3f47d2b28dde",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1087&s=0&ref=https://www.danube.sa/en/search&ptid=f53",
           "https://www.danube.sa/en/store_selector"
         ],
         "all_products": [],
@@ -1318,11 +1572,11 @@
         "title": "Danube - Danube",
         "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By BigBag (8) Brands (1) Chefz (25) Departments (26) Doos (25) Hungerstation (21) Jahez (10) Jahez V2 (25) Mrsool (15) Mrsool V2 (24) Price  0.00 -  1.00  1.00 -  10.00  10.00 -  19.00  19.00 -  28.00 ",
         "json_urls": [
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=699988ce-de3a-4228-8870-664d61d2db29",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=3755db10-20ab-4e2d-9b24-a8baeefeb7e2&pa",
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=0f30b35572dcae30",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1620&s=0&ref=https://www.danube.sa/en/search&ptid=c95",
           "https://1d2iewlqad-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20vanilla%20JavaScript%20(lite)%203.27.0%3Binstantsearch.js%202.10.3%3BJS%2",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1148&s=0&ref=https://www.danube.sa/en/search&ptid=c68",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=3aa0b3ed7d220df9",
           "https://www.danube.sa/en/store_selector"
         ],
         "all_products": [
@@ -1344,13 +1598,13 @@
         "status": 200,
         "final_url": "https://www.danube.sa/en/search?query=goody+peanut",
         "title": "Danube - Danube",
-        "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By BigBag (2) Chefz (48) Departments (60) Doos (43) Hungerstation (27) Jahez V2 (48) Mrsool (4) Mrsool V2 (15) Recommended Products (2) Price  0.00 -  3.00  3.00 -  11.00  11.00 -  19.00  19.00 -  27.00",
+        "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By BigBag (2) Chefz (48) Departments (61) Doos (43) Hungerstation (27) Jahez V2 (48) Mrsool (4) Mrsool V2 (15) Recommended Products (2) Price  0.00 -  3.00  3.00 -  11.00  11.00 -  19.00  19.00 -  27.00",
         "json_urls": [
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=30f63f49-1aa5-4dc5-8fd2-3c0aa13c6c6b",
-          "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=2c177bf49c36950e",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=945&s=0&ref=https://www.danube.sa/en/search&ptid=a0f0",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=f3e79541-92b5-4c42-a0d3-58aea3c10052&pa",
           "https://1d2iewlqad-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20vanilla%20JavaScript%20(lite)%203.27.0%3Binstantsearch.js%202.10.3%3BJS%2",
+          "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=612b469abf738eba",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1510&s=0&ref=https://www.danube.sa/en/search&ptid=e16",
           "https://www.danube.sa/en/store_selector"
         ],
         "all_products": [
@@ -1488,10 +1742,10 @@
         ],
         "error": "TimeoutError: ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\nattempting click action\n  -   waiting for element to be visible, enabled and stable\n  -   element is visible, enabled and stable\n  -   scrollin",
         "json_urls": [
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=dbfab7fd-aa85-44bd-9f3d-67c45537f93a",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=9de24fe6-d6e1-4d5c-9fea-afccc7010e0a&pa",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=6221c4e049de443c",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1686&s=0&ref=https://www.danube.sa/en&ptid=fec7e59c6d",
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=2223&s=0&ref=https://www.danube.sa/en&ptid=a19269326f",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=61006f34829aa064",
           "https://www.danube.sa/en/store_selector"
         ],
         "all_products": [],
@@ -1640,8 +1894,8 @@
         "title": "Shop Goody peanut butter Online | Panda KSA",
         "page_start": "Express Scheduled Click & Collect Card Store English Delivery Your address Welcome Login / Signup Shop Goody peanut butter Goody peanut butter 31 Products Found 43% Off 454 gm Goody Peanut Butter Cinnamon 454g Jams & Spreads 28 15.99 1 30% Off 510 gm Goody Peanut Butter Creamy Jar 510 g Jams & ",
         "json_urls": [
-          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://panda.sa/api/interactions",
+          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
           "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://api.iconify.design/mdi.json?icons=cart%2Cheart-outline%2Cminus%2Cplus"
@@ -1692,7 +1946,7 @@
             13.99
           ]
         ],
-        "products_seen": 44,
+        "products_seen": 47,
         "relevant": 11,
         "matches": 1,
         "sample_names": [
@@ -1773,53 +2027,22 @@
         "url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=goody+peanut+butter",
         "status": 200,
         "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=goody+peanut+butter",
-        "title": "Attention Required! | Cloudflare",
-        "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
-        "json_urls": [
-          "https://gcc.luluhypermarket.com/api/app-config?country=sa"
-        ],
-        "all_products": [],
-        "products_seen": 0,
-        "relevant": 0,
-        "matches": 0,
-        "sample_names": []
-      },
-      {
-        "mode": "url",
-        "url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=goody+melty+peanut+butter",
-        "status": 200,
-        "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=goody+melty+peanut+butter",
-        "title": "goody melty peanut butter | LuLu KSA",
+        "title": "goody peanut butter | LuLu KSA",
         "page_start": "HYPERMARKET MINUTES Search for \"Anything\" Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Peanut Butter (48) Laban (43) Body Cream & Moisturizers (39) Cookies (27) Unsalted Butter (31) View All Brand Activia (8) Afia (1) Al Ba",
         "json_urls": [
           "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
           "https://gcc.luluhypermarket.com/api/auth/session",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/auth/session",
           "https://gcc.luluhypermarket.com/api/app-config?country=sa",
           "https://ph-analytics.luluhypermarket.com/e/",
-          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
           "https://ph-analytics.luluhypermarket.com/e/",
           "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
           "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
-          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17971846",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17972767",
           "https://ph-analytics.luluhypermarket.com/e/"
         ],
         "all_products": [
-          [
-            "Goody Cinnamon Peanut Butter Spread 454 g",
-            23.65
-          ],
-          [
-            "Goody Chia & Flaxseed Melty Peanut Butter Spread 454 g",
-            32.9
-          ],
-          [
-            "Goody Original Melty Peanut Butter Spread 454 g",
-            28.8
-          ],
-          [
-            "Goody No Added Sugar Melty Peanut Butter Spread 454 g",
-            28.8
-          ],
           [
             "Goody Chunky Peanut Butter 510 g",
             23.65
@@ -1847,6 +2070,22 @@
           [
             "Goody Break Caramel Flavor Peanut Butter Bites 80 g",
             9.8
+          ],
+          [
+            "Goody Cinnamon Peanut Butter Spread 454 g",
+            23.65
+          ],
+          [
+            "Goody Chia & Flaxseed Melty Peanut Butter Spread 454 g",
+            32.9
+          ],
+          [
+            "Goody Original Melty Peanut Butter Spread 454 g",
+            28.8
+          ],
+          [
+            "Goody No Added Sugar Melty Peanut Butter Spread 454 g",
+            28.8
           ]
         ],
         "products_seen": 28,
@@ -1874,19 +2113,19 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=goody+peanut+butter",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Skin Care Baby Toiletries Biscuits & Cookies Ketchup Cheese & Butter Oil Sprays Canned Fruits & Vegetables Marinated Chicken Canned Olives & Pickels Pasta Hair Care Pasta Oil & Ghee Fresh Poultry Cooking Sauces Oil Sprays Pasta Body Crea",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Body Scrub Butter Soap Dates Filled Body Butter Moisturizers Keto Diet Sweets Bread & Bakery Cheese & Milk Hair & Skin Care Skin Care Cheese & Milk Healthy Snacks & Food Fresh Poultry & Meat Fresh Poultry & Meat Kashta Ice Cream Sticks C",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=195924888&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=443415357&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
           "https://api.ipify.org/?format=json",
           "https://api64.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797184716736&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797276765223&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T20%3A58%3A38.095Z%2B0300&sent_at=2026-12-13T20%3A58%3A40."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A32%3A46.172Z%2B0300&sent_at=2026-12-14T22%3A32%3A48."
         ],
         "all_products": [
           [
@@ -1922,10 +2161,6 @@
             12.95
           ],
           [
-            "Goody Lasagnia 500 gm",
-            11.95
-          ],
-          [
             "Goody Ketchup 425 ml",
             8.95
           ],
@@ -1942,20 +2177,12 @@
             20.95
           ],
           [
-            "Goody Pasta Conchigli 450gm",
-            6.95
+            "Goody Break Popcorn Pops BBQ Curry 70 gm",
+            9.95
           ],
           [
             "Goody Chopped Tomatoes 400 gm",
             6.95
-          ],
-          [
-            "Goody Vermicelli Nest 250 gm",
-            6.95
-          ],
-          [
-            "Goody Break Popcorn Pops BBQ Curry 70 gm",
-            9.95
           ],
           [
             "Goody Sliced Black Olive 240gm",
@@ -1970,28 +2197,28 @@
             19.95
           ],
           [
+            "Goody Sliced Green Olive 240gm",
+            9.95
+          ],
+          [
             "Goody Tuna Tenderina Jalapeno 80 gm",
             5.75
           ],
           [
-            "Goody Sliced Green Olive 240gm",
-            9.95
+            "Goody Vermicelli Nest 250 gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Conchigli 450gm",
+            6.95
           ],
           [
             "Goody Microwavable Popcorn Butter Flavor 3 pcs 85 gm",
             13.95
           ],
           [
-            "Goody White Meat Tuna In Sunflower Oil 90 gm",
-            7.95
-          ],
-          [
             "Goody Sauce Spicy Chipotle 250ml",
             19.95
-          ],
-          [
-            "Goody Sieved Tomatoes 700 gm",
-            15.95
           ],
           [
             "Goody Break Popcorn Pops Dark Chocolate 70 gm",
@@ -2002,28 +2229,28 @@
             5.75
           ],
           [
+            "Goody White Meat Tuna In Sunflower Oil 90 gm",
+            7.95
+          ],
+          [
             "Goody Sieved Tomatoes 350g",
             9.95
-          ],
-          [
-            "Goody Pasta Sauce Pesto 190 gm",
-            24.95
-          ],
-          [
-            "Goody Mayonnaise Orginal Sqz 425 ml",
-            21.95
-          ],
-          [
-            "Goody Pasta Penne Rigate (No.31) 450 gm",
-            6.95
           ],
           [
             "Goody Hot Sauce 88 ml",
             2.95
           ],
           [
+            "Goody Sieved Tomatoes 700 gm",
+            15.95
+          ],
+          [
             "Goody Sauce Smoked BBQ 250 ml",
             19.95
+          ],
+          [
+            "Goody Mayonnaise Orginal Sqz 425 ml",
+            21.95
           ],
           [
             "Goody Grape Leaves 960 gm",
@@ -2048,10 +2275,22 @@
           [
             "Goody Break Popcorn Pops Sour Cream 70 gm",
             9.95
+          ],
+          [
+            "Goody Red Kidney Beans 425 gm",
+            7.95
+          ],
+          [
+            "Goody Pancake Syrup Orginal 710 ml",
+            20.95
+          ],
+          [
+            "Goody Pasta Sauce Arrabbiata 420 gm",
+            20.95
           ]
         ],
-        "products_seen": 248,
-        "relevant": 59,
+        "products_seen": 238,
+        "relevant": 54,
         "matches": 0,
         "sample_names": [
           "Goody Break Popcorn Pops BBQ Curry 70 gm",
@@ -2077,19 +2316,19 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=goody+melty+peanut+butter",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Cheese & Milk Hair & Skin Care Personal Care Sweets & Specialty Coffee Fresh Poultry & Meat Bread & Bakery Cheese & Milk Healthy Snacks & Food Fresh Poultry & Meat Kashta Skin Care Baby Skin & Personal Care Sweets & Specialty Coffee Skin",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Melto Baja Cheese, Butter & Cream Chocolate & Candy Nuts & Dried Fruits Biscuits & Cake Salty Snacks & Nuts Cookies & Wafers Chips in Bags Puffs Spreadables Canned meat & Seafood Canned Beans Chips Topping & Filling Popcorn Sweet Snacks ",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=740118210&appName=ninja-website&environment=default",
-          "https://api.ipify.org/?format=json",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=614824911&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://api64.ipify.org/?format=json",
+          "https://api.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797184742440&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797276809679&dep=2%2CPAGE_LOAD",
           "https://graphql.ananinja.com/graphql",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T20%3A59%3A03.675Z%2B0300&sent_at=2026-12-13T20%3A59%3A05."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A33%3A30.722Z%2B0300&sent_at=2026-12-14T22%3A33%3A32."
         ],
         "all_products": [
           [
@@ -2125,10 +2364,6 @@
             13.95
           ],
           [
-            "Goody Lasagnia 500 gm",
-            11.95
-          ],
-          [
             "Goody Ketchup 425 ml",
             8.95
           ],
@@ -2145,24 +2380,16 @@
             20.95
           ],
           [
-            "Goody Pasta Conchigli 450gm",
-            6.95
-          ],
-          [
-            "Goody Vermicelli Nest 250 gm",
-            6.95
-          ],
-          [
-            "Goody Chopped Tomatoes 400 gm",
-            6.95
-          ],
-          [
             "Goody Break Popcorn Pops BBQ Curry 70 gm",
             9.95
           ],
           [
             "Goody Sliced Black Olive 240gm",
             8.95
+          ],
+          [
+            "Goody Chopped Tomatoes 400 gm",
+            6.95
           ],
           [
             "Goody Lite Mayonnaise 425 ml",
@@ -2173,28 +2400,28 @@
             19.95
           ],
           [
+            "Goody Sliced Green Olive 240gm",
+            9.95
+          ],
+          [
             "Goody Tuna Tenderina Jalapeno 80 gm",
             5.75
           ],
           [
-            "Goody Sliced Green Olive 240gm",
-            9.95
+            "Goody Vermicelli Nest 250 gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Conchigli 450gm",
+            6.95
           ],
           [
             "Goody Microwavable Popcorn Butter Flavor 3 pcs 85 gm",
             13.95
           ],
           [
-            "Goody White Meat Tuna In Sunflower Oil 90 gm",
-            7.95
-          ],
-          [
             "Goody Sauce Spicy Chipotle 250ml",
             19.95
-          ],
-          [
-            "Goody Sieved Tomatoes 700 gm",
-            15.95
           ],
           [
             "Goody Break Popcorn Pops Dark Chocolate 70 gm",
@@ -2205,28 +2432,28 @@
             5.75
           ],
           [
+            "Goody White Meat Tuna In Sunflower Oil 90 gm",
+            7.95
+          ],
+          [
             "Goody Sieved Tomatoes 350g",
             9.95
-          ],
-          [
-            "Goody Pasta Sauce Pesto 190 gm",
-            24.95
-          ],
-          [
-            "Goody Mayonnaise Orginal Sqz 425 ml",
-            21.95
-          ],
-          [
-            "Goody Pasta Penne Rigate (No.31) 450 gm",
-            6.95
           ],
           [
             "Goody Hot Sauce 88 ml",
             2.95
           ],
           [
+            "Goody Sieved Tomatoes 700 gm",
+            15.95
+          ],
+          [
             "Goody Sauce Smoked BBQ 250 ml",
             19.95
+          ],
+          [
+            "Goody Mayonnaise Orginal Sqz 425 ml",
+            21.95
           ],
           [
             "Goody Grape Leaves 960 gm",
@@ -2251,10 +2478,22 @@
           [
             "Goody Break Popcorn Pops Sour Cream 70 gm",
             9.95
+          ],
+          [
+            "Goody Pancake Syrup Orginal 710 ml",
+            20.95
+          ],
+          [
+            "Goody Red Kidney Beans 425 gm",
+            7.95
+          ],
+          [
+            "Goody Pasta Sauce Arrabbiata 420 gm",
+            20.95
           ]
         ],
-        "products_seen": 265,
-        "relevant": 59,
+        "products_seen": 255,
+        "relevant": 54,
         "matches": 0,
         "sample_names": [
           "Goody Break Popcorn Pops BBQ Curry 70 gm",
@@ -2280,19 +2519,19 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=goody+peanut+butter+no+sugar",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Baby Care Bread & Bakery Cheese & Milk Personal Care Lips Bread & Bakery Cheese & Milk Healthy Snacks & Food Yoghurt & Fresh Milk Lip Care Skin Care Baby Bath Baby Skin & Personal Care Personal Care Hair Care Skin Care Baby Puree Baby To",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Keto Diet Sweets Gluten Free Contact Lenses Baja Beverages Beverages Ice Cream Ice Cream Soft Drinks Single Pack Sparkling Water Single Pack Ice Cream Sticks Cups & Tubs Family Packs Ice Cream Ice Cream Sandwich Diet & Zero Sugar Soft Dr",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=562276390&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=371234349&appName=ninja-website&environment=default",
           "https://api.ipify.org/?format=json",
           "https://api64.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797184768670&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797276834725&dep=2%2CPAGE_LOAD",
           "https://graphql.ananinja.com/graphql",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T20%3A59%3A29.404Z%2B0300&sent_at=2026-12-13T20%3A59%3A31."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A33%3A55.493Z%2B0300&sent_at=2026-12-14T22%3A33%3A57."
         ],
         "all_products": [
           [
@@ -2332,20 +2571,12 @@
             13.95
           ],
           [
-            "Goody Lasagnia 500 gm",
-            11.95
-          ],
-          [
             "Goody Ketchup 425 ml",
             8.95
           ],
           [
             "Goody Whole Black Olive 240gm",
             9.95
-          ],
-          [
-            "Goody Pasta Penne Rigate (No.31) 450 gm",
-            6.95
           ],
           [
             "Goody Break Popcorn Pops Caramel 70 gm",
@@ -2356,24 +2587,16 @@
             20.95
           ],
           [
-            "Goody Pasta Conchigli 450gm",
-            6.95
-          ],
-          [
-            "Goody Chopped Tomatoes 400 gm",
-            6.95
-          ],
-          [
-            "Goody Vermicelli Nest 250 gm",
-            6.95
-          ],
-          [
             "Goody Break Popcorn Pops BBQ Curry 70 gm",
             9.95
           ],
           [
             "Goody Sliced Black Olive 240gm",
             8.95
+          ],
+          [
+            "Goody Chopped Tomatoes 400 gm",
+            6.95
           ],
           [
             "Goody Lite Mayonnaise 425 ml",
@@ -2384,28 +2607,32 @@
             19.95
           ],
           [
+            "Goody Sliced Green Olive 240gm",
+            9.95
+          ],
+          [
             "Goody Tuna Tenderina Jalapeno 80 gm",
             5.75
           ],
           [
-            "Goody Sliced Green Olive 240gm",
-            9.95
+            "Goody Vermicelli Nest 250 gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Conchigli 450gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Penne Rigate (No.31) 450 gm",
+            6.95
           ],
           [
             "Goody Microwavable Popcorn Butter Flavor 3 pcs 85 gm",
             13.95
           ],
           [
-            "Goody White Meat Tuna In Sunflower Oil 90 gm",
-            7.95
-          ],
-          [
             "Goody Sauce Spicy Chipotle 250ml",
             19.95
-          ],
-          [
-            "Goody Sieved Tomatoes 700 gm",
-            15.95
           ],
           [
             "Goody Break Popcorn Pops Dark Chocolate 70 gm",
@@ -2416,24 +2643,28 @@
             5.75
           ],
           [
+            "Goody White Meat Tuna In Sunflower Oil 90 gm",
+            7.95
+          ],
+          [
             "Goody Sieved Tomatoes 350g",
             9.95
-          ],
-          [
-            "Goody Pasta Sauce Pesto 190 gm",
-            24.95
-          ],
-          [
-            "Goody Mayonnaise Orginal Sqz 425 ml",
-            21.95
           ],
           [
             "Goody Hot Sauce 88 ml",
             2.95
           ],
           [
+            "Goody Sieved Tomatoes 700 gm",
+            15.95
+          ],
+          [
             "Goody Sauce Smoked BBQ 250 ml",
             19.95
+          ],
+          [
+            "Goody Mayonnaise Orginal Sqz 425 ml",
+            21.95
           ],
           [
             "Goody Grape Leaves 960 gm",
@@ -2454,10 +2685,18 @@
           [
             "Goody Mushrooms Pieces & Stems 200gm",
             6.95
+          ],
+          [
+            "Goody Break Popcorn Pops Sour Cream 70 gm",
+            9.95
+          ],
+          [
+            "Goody Red Kidney Beans 425 gm",
+            7.95
           ]
         ],
         "products_seen": 300,
-        "relevant": 57,
+        "relevant": 53,
         "matches": 0,
         "sample_names": [
           "Goody Break Popcorn Pops BBQ Curry 70 gm",
@@ -2483,19 +2722,19 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=goody+peanut",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Dates Filled Microwave Popcorn Grain Bars Keto Diet Sweets Ice Cream Ice Cream Sticks Cups & Tubs Ice Cream Cones Ice Cream Ice Cream Sandwich Ice Cream Chocolate & Candy Chocolate & Candy Biscuits & Cake Biscuits & Cookies Ketchup Canne",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Chocolate & Candy Biscuits & Cake Chips in Bags Spreadables Canned meat & Seafood Canned Beans Topping & Filling Popcorn Sweet Snacks Ice Cream Cones Ice Cream Ice Cream Ice Cream Sticks Cups & Tubs Ice Cream Sandwich Ice Cream Chocolate",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=473180400&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=818063674&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
-          "https://api.ipify.org/?format=json",
           "https://api64.ipify.org/?format=json",
+          "https://api.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797184792884&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797276859238&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T20%3A59%3A54.073Z%2B0300&sent_at=2026-12-13T20%3A59%3A56."
+          "https://graphql.ananinja.com/graphql",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A34%3A20.283Z%2B0300&sent_at=2026-12-14T22%3A34%3A22."
         ],
         "all_products": [
           [
@@ -2531,10 +2770,6 @@
             12.95
           ],
           [
-            "Goody Lasagnia 500 gm",
-            11.95
-          ],
-          [
             "Goody Ketchup 425 ml",
             8.95
           ],
@@ -2551,20 +2786,12 @@
             20.95
           ],
           [
-            "Goody Pasta Conchigli 450gm",
-            6.95
+            "Goody Break Popcorn Pops BBQ Curry 70 gm",
+            9.95
           ],
           [
             "Goody Chopped Tomatoes 400 gm",
             6.95
-          ],
-          [
-            "Goody Vermicelli Nest 250 gm",
-            6.95
-          ],
-          [
-            "Goody Break Popcorn Pops BBQ Curry 70 gm",
-            9.95
           ],
           [
             "Goody Sliced Black Olive 240gm",
@@ -2579,24 +2806,24 @@
             19.95
           ],
           [
-            "Goody Tuna Tenderina Jalapeno 80 gm",
-            5.75
-          ],
-          [
             "Goody Sliced Green Olive 240gm",
             9.95
           ],
           [
-            "Goody White Meat Tuna In Sunflower Oil 90 gm",
-            7.95
+            "Goody Tuna Tenderina Jalapeno 80 gm",
+            5.75
+          ],
+          [
+            "Goody Vermicelli Nest 250 gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Conchigli 450gm",
+            6.95
           ],
           [
             "Goody Sauce Spicy Chipotle 250ml",
             19.95
-          ],
-          [
-            "Goody Sieved Tomatoes 700 gm",
-            15.95
           ],
           [
             "Goody Break Popcorn Pops Dark Chocolate 70 gm",
@@ -2607,28 +2834,28 @@
             5.75
           ],
           [
+            "Goody White Meat Tuna In Sunflower Oil 90 gm",
+            7.95
+          ],
+          [
             "Goody Sieved Tomatoes 350g",
             9.95
-          ],
-          [
-            "Goody Pasta Sauce Pesto 190 gm",
-            24.95
-          ],
-          [
-            "Goody Mayonnaise Orginal Sqz 425 ml",
-            21.95
-          ],
-          [
-            "Goody Pasta Penne Rigate (No.31) 450 gm",
-            6.95
           ],
           [
             "Goody Hot Sauce 88 ml",
             2.95
           ],
           [
+            "Goody Sieved Tomatoes 700 gm",
+            15.95
+          ],
+          [
             "Goody Sauce Smoked BBQ 250 ml",
             19.95
+          ],
+          [
+            "Goody Mayonnaise Orginal Sqz 425 ml",
+            21.95
           ],
           [
             "Goody Grape Leaves 960 gm",
@@ -2657,10 +2884,22 @@
           [
             "Goody Pancake Syrup Orginal 710 ml",
             20.95
+          ],
+          [
+            "Goody Red Kidney Beans 425 gm",
+            7.95
+          ],
+          [
+            "Goody Pasta Sauce Arrabbiata 420 gm",
+            20.95
+          ],
+          [
+            "Goody Pasta Penne Rigate (No.31) 450 gm",
+            6.95
           ]
         ],
-        "products_seen": 141,
-        "relevant": 59,
+        "products_seen": 134,
+        "relevant": 54,
         "matches": 0,
         "sample_names": [
           "Goody Break Popcorn Pops BBQ Curry 70 gm",
@@ -2696,27 +2935,27 @@
         ],
         "final_url": "https://ananinja.com/sa/en/product/search?q=goody%20peanut%20butter",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Microwave Popcorn Butter Body Scrub Butter Soap Canned Fruits & Vegetables Marinated Chicken Canned Olives & Pickels Pasta Ghee Shampoo Face Mask & Scrub Baby Skin Care Conditioner Tea Biscuits Butter Dates Filled Body Butter Moisturizer",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Body Scrub Butter Soap Dates Filled Body Butter Moisturizers Keto Diet Sweets Bread & Bakery Cheese & Milk Hair & Skin Care Skin Care Cheese & Milk Healthy Snacks & Food Fresh Poultry & Meat Fresh Poultry & Meat Kashta Ice Cream Sticks C",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=304249917&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=998278984&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
           "https://api.ipify.org/?format=json",
           "https://api64.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797184818415&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797276883875&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T21%3A00%3A19.259Z%2B0300&sent_at=2026-12-13T21%3A00%3A21.",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=304249917&appName=ninja-website&environment=default",
-          "https://api.ipify.org/?format=json",
-          "https://graphql.ananinja.com/graphql",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A34%3A44.659Z%2B0300&sent_at=2026-12-14T22%3A34%3A46.",
           "https://api64.ipify.org/?format=json",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
+          "https://api.ipify.org/?format=json",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=998278984&appName=ninja-website&environment=default",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU16UTJPVFkyTTJRdE16Um1aUzAwTUdSbExUazJNREF0WVdZeE9UY3dPVGsxWkRBMQ%22%7D&cb=179",
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU56azJOMlEzWVRrdFpHWXpZeTAwTWpJekxXRm1PVEV0TkRjNFl6UTFabUUyTlRKaA%22%7D&cb=179",
+          "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql"
         ],
         "all_products": [
@@ -2753,10 +2992,6 @@
             12.95
           ],
           [
-            "Goody Lasagnia 500 gm",
-            11.95
-          ],
-          [
             "Goody Ketchup 425 ml",
             8.95
           ],
@@ -2773,20 +3008,12 @@
             20.95
           ],
           [
-            "Goody Pasta Conchigli 450gm",
-            6.95
+            "Goody Break Popcorn Pops BBQ Curry 70 gm",
+            9.95
           ],
           [
             "Goody Chopped Tomatoes 400 gm",
             6.95
-          ],
-          [
-            "Goody Vermicelli Nest 250 gm",
-            6.95
-          ],
-          [
-            "Goody Break Popcorn Pops BBQ Curry 70 gm",
-            9.95
           ],
           [
             "Goody Sliced Black Olive 240gm",
@@ -2801,28 +3028,28 @@
             19.95
           ],
           [
+            "Goody Sliced Green Olive 240gm",
+            9.95
+          ],
+          [
             "Goody Tuna Tenderina Jalapeno 80 gm",
             5.75
           ],
           [
-            "Goody Sliced Green Olive 240gm",
-            9.95
+            "Goody Vermicelli Nest 250 gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Conchigli 450gm",
+            6.95
           ],
           [
             "Goody Microwavable Popcorn Butter Flavor 3 pcs 85 gm",
             13.95
           ],
           [
-            "Goody White Meat Tuna In Sunflower Oil 90 gm",
-            7.95
-          ],
-          [
             "Goody Sauce Spicy Chipotle 250ml",
             19.95
-          ],
-          [
-            "Goody Sieved Tomatoes 700 gm",
-            15.95
           ],
           [
             "Goody Break Popcorn Pops Dark Chocolate 70 gm",
@@ -2833,28 +3060,28 @@
             5.75
           ],
           [
+            "Goody White Meat Tuna In Sunflower Oil 90 gm",
+            7.95
+          ],
+          [
             "Goody Sieved Tomatoes 350g",
             9.95
-          ],
-          [
-            "Goody Pasta Sauce Pesto 190 gm",
-            24.95
-          ],
-          [
-            "Goody Mayonnaise Orginal Sqz 425 ml",
-            21.95
-          ],
-          [
-            "Goody Pasta Penne Rigate (No.31) 450 gm",
-            6.95
           ],
           [
             "Goody Hot Sauce 88 ml",
             2.95
           ],
           [
+            "Goody Sieved Tomatoes 700 gm",
+            15.95
+          ],
+          [
             "Goody Sauce Smoked BBQ 250 ml",
             19.95
+          ],
+          [
+            "Goody Mayonnaise Orginal Sqz 425 ml",
+            21.95
           ],
           [
             "Goody Grape Leaves 960 gm",
@@ -2879,10 +3106,22 @@
           [
             "Goody Break Popcorn Pops Sour Cream 70 gm",
             9.95
+          ],
+          [
+            "Goody Red Kidney Beans 425 gm",
+            7.95
+          ],
+          [
+            "Goody Pancake Syrup Orginal 710 ml",
+            20.95
+          ],
+          [
+            "Goody Pasta Sauce Arrabbiata 420 gm",
+            20.95
           ]
         ],
-        "products_seen": 248,
-        "relevant": 59,
+        "products_seen": 238,
+        "relevant": 54,
         "matches": 0,
         "sample_names": [
           "Goody Break Popcorn Pops BBQ Curry 70 gm",
@@ -2914,12 +3153,12 @@
         "title": "Danube - Danube",
         "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By BigBag (8) Brands (1) Chefz (23) Departments (24) Doos (23) Hungerstation (21) Jahez (10) Jahez V2 (23) Mrsool (15) Mrsool V2 (23) Price  0.00 -  1.00  1.00 -  9.00  9.00 -  17.00  17.00 -  25.00  ",
         "json_urls": [
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=209b7104-c060-4539-a975-3a42d7fadd5a",
-          "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=1965d839-f15d-469b-a3a4-41e3f6c5a6dc&pa",
           "https://1d2iewlqad-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20vanilla%20JavaScript%20(lite)%203.27.0%3Binstantsearch.js%202.10.3%3BJS%2",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=3744&s=0&ref=https://www.danube.sa/en/search&ptid=eb1",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=861571112609c705",
-          "https://www.danube.sa/en/store_selector"
+          "https://www.danube.sa/en/store_selector",
+          "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.324.1&s=e43f9a03d226ad94",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=2834&s=0&ref=https://www.danube.sa/en/search&ptid=5e4"
         ],
         "all_products": [
           [
@@ -2991,9 +3230,9 @@
         "page_start": "Express Scheduled Click & Collect Card Store English Delivery Your address Welcome Login / Signup Shop Goody natural peanut butter no sugar Goody natural peanut butter no sugar 31 Products Found 454 gm Goody Natural Peanut Butter No Sugar Added 454g Jams & Spreads 33.99 1 43% Off 454 gm Goody Pe",
         "json_urls": [
           "https://panda.sa/api/interactions",
-          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
+          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://api.iconify.design/mdi.json?icons=cart%2Cheart-outline%2Cminus%2Cplus"
         ],
         "all_products": [
@@ -3103,7 +3342,8 @@
         "title": "Attention Required! | Cloudflare",
         "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
         "json_urls": [
-          "https://gcc.luluhypermarket.com/api/app-config?country=sa"
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://gcc.luluhypermarket.com/api/auth/session"
         ],
         "all_products": [],
         "products_seen": 0,
@@ -3125,24 +3365,119 @@
             true
           ]
         ],
-        "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=Goody+natural+peanut+butter+no+sugar",
-        "title": "Attention Required! | Cloudflare",
-        "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
+        "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=goody+natural+peanut+butter+no+sugar",
+        "title": "Best Online Store for Groceries, Fresh foods ,Electronics & Mobiles with free delivery",
+        "page_start": "HYPERMARKET MINUTES Search for \"Anything\" Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Permanent Colorants (59) Laban (43) Peanut Butter (44) Body Cream & Moisturizers (43) Still Water (20) View All Brand Acqua Panna (3) Ac",
         "json_urls": [
-          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
           "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://gcc.luluhypermarket.com/api/client/v2/ffc/?options=%7B%22contentType%22%3A%22application%2Fjson%22%7D",
           "https://ph-analytics.luluhypermarket.com/e/",
           "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
           "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
           "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
-          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17971850",
-          "https://ph-analytics.luluhypermarket.com/e/"
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17972771",
+          "https://gcc.luluhypermarket.com/api/client/autocomplete/v2/?search_text=Goody+natural+peanut+butter+no+sugar&store_id=3734&locale=en&country=SA",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://gcc.luluhypermarket.com/api/client/autocomplete/v2/?search_text=Goody+natural+peanut+butter+no+sugar&store_id=3734&locale=en&country=SA",
+          "https://gcc.luluhypermarket.com/api/client/list/?search_text=Goody+natural+peanut+butter+no+sugar&page_size=12",
+          "https://gcc.luluhypermarket.com/api/search-redirection?search_text=Goody+natural+peanut+butter+no+sugar",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/auth/session",
+          "https://st-eu.dynamicyield.com/spa/json?sec=9882999&ref=&scriptVersion=2.106.0&id=-4485584282170931800&jsession=9h2rdlsct7vmqp7bd664h0k906qlbu6n&isSesNew=false&",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
+          "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17972771"
         ],
-        "all_products": [],
-        "products_seen": 0,
-        "relevant": 0,
+        "all_products": [
+          [
+            "Goody Chunky Peanut Butter 510 g",
+            23.65
+          ],
+          [
+            "Goody Chunky Peanut Butter 340 g",
+            16.4
+          ],
+          [
+            "Goody Creamy Peanut Butter 800 g",
+            32.7
+          ],
+          [
+            "Goody Chunky Peanut Butter 800 g",
+            32.7
+          ],
+          [
+            "Goody Break Original Flavor Peanut Butter Bites 80 g",
+            9.8
+          ],
+          [
+            "Goody Break Cocoa Flavor Peanut Butter Bites 80 g",
+            9.8
+          ],
+          [
+            "Goody Break Caramel Flavor Peanut Butter Bites 80 g",
+            9.8
+          ],
+          [
+            "Goody Cinnamon Peanut Butter Spread 454 g",
+            23.65
+          ],
+          [
+            "Goody Chunky Peanut Butter 510 g",
+            23.65
+          ],
+          [
+            "Goody Chunky Peanut Butter 340 g",
+            16.4
+          ],
+          [
+            "Goody Creamy Peanut Butter 800 g",
+            32.7
+          ],
+          [
+            "Goody Chunky Peanut Butter 800 g",
+            32.7
+          ],
+          [
+            "Goody Break Original Flavor Peanut Butter Bites 80 g",
+            9.8
+          ],
+          [
+            "Goody Break Cocoa Flavor Peanut Butter Bites 80 g",
+            9.8
+          ],
+          [
+            "Goody Break Caramel Flavor Peanut Butter Bites 80 g",
+            9.8
+          ],
+          [
+            "Goody Cinnamon Peanut Butter Spread 454 g",
+            23.65
+          ],
+          [
+            "Goody Chia & Flaxseed Melty Peanut Butter Spread 454 g",
+            32.9
+          ],
+          [
+            "Goody Original Melty Peanut Butter Spread 454 g",
+            28.8
+          ]
+        ],
+        "products_seen": 45,
+        "relevant": 18,
         "matches": 0,
-        "sample_names": []
+        "sample_names": [
+          "Goody Break Caramel Flavor Peanut Butter Bites 80 g",
+          "Goody Break Cocoa Flavor Peanut Butter Bites 80 g",
+          "Goody Break Original Flavor Peanut Butter Bites 80 g",
+          "Goody Chia & Flaxseed Melty Peanut Butter Spread 454 g",
+          "Goody Chunky Peanut Butter 340 g",
+          "Goody Chunky Peanut Butter 510 g",
+          "Goody Chunky Peanut Butter 800 g",
+          "Goody Cinnamon Peanut Butter Spread 454 g",
+          "Goody Creamy Peanut Butter 800 g",
+          "Goody Original Melty Peanut Butter Spread 454 g"
+        ]
       }
     ],
     "ninja": [
@@ -3152,19 +3487,19 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=Goody+natural+peanut+butter+no+sugar",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Hair Care Skin Care Body Wash Baby Puree Bottles & Food Prep Teats Nurseries & Feeding Baby Toiletries Baby Food & Cereals Green Tea Coffee & Tea & Matcha Sweetners Biscuits & Cookies Cake & Brownies Cleaning and Laundry Cheese & Pickles",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Baja Cheese, Butter & Cream Chocolate & Candy Nuts & Dried Fruits Biscuits & Cake Salty Snacks & Nuts Cookies & Wafers Potato Chips Chips in Bags Honey Spreadables Canned meat & Seafood Canned Beans Juices Single Pack Topping & Filling C",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=948550206&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=645495348&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
-          "https://api.ipify.org/?format=json",
           "https://api64.ipify.org/?format=json",
+          "https://api.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797185059841&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797277156173&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T21%3A04%3A20.869Z%2B0300&sent_at=2026-12-13T21%3A04%3A22."
+          "https://graphql.ananinja.com/graphql",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A39%3A17.432Z%2B0300&sent_at=2026-12-14T22%3A39%3A19."
         ],
         "all_products": [
           [
@@ -3208,20 +3543,12 @@
             12.95
           ],
           [
-            "Goody Lasagnia 500 gm",
-            11.95
-          ],
-          [
             "Goody Ketchup 425 ml",
             8.95
           ],
           [
             "Goody Whole Black Olive 240gm",
             9.95
-          ],
-          [
-            "Goody Pasta Penne Rigate (No.31) 450 gm",
-            6.95
           ],
           [
             "Goody Break Popcorn Pops Caramel 70 gm",
@@ -3232,20 +3559,12 @@
             20.95
           ],
           [
-            "Goody Pasta Conchigli 450gm",
-            6.95
+            "Goody Break Popcorn Pops BBQ Curry 70 gm",
+            9.95
           ],
           [
             "Goody Chopped Tomatoes 400 gm",
             6.95
-          ],
-          [
-            "Goody Vermicelli Nest 250 gm",
-            6.95
-          ],
-          [
-            "Goody Break Popcorn Pops BBQ Curry 70 gm",
-            9.95
           ],
           [
             "Goody Sliced Black Olive 240gm",
@@ -3260,28 +3579,32 @@
             19.95
           ],
           [
+            "Goody Sliced Green Olive 240gm",
+            9.95
+          ],
+          [
             "Goody Tuna Tenderina Jalapeno 80 gm",
             5.75
           ],
           [
-            "Goody Sliced Green Olive 240gm",
-            9.95
+            "Goody Vermicelli Nest 250 gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Conchigli 450gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Penne Rigate (No.31) 450 gm",
+            6.95
           ],
           [
             "Goody Microwavable Popcorn Butter Flavor 3 pcs 85 gm",
             13.95
           ],
           [
-            "Goody White Meat Tuna In Sunflower Oil 90 gm",
-            7.95
-          ],
-          [
             "Goody Sauce Spicy Chipotle 250ml",
             19.95
-          ],
-          [
-            "Goody Sieved Tomatoes 700 gm",
-            15.95
           ],
           [
             "Goody Break Popcorn Pops Dark Chocolate 70 gm",
@@ -3292,24 +3615,28 @@
             5.75
           ],
           [
+            "Goody White Meat Tuna In Sunflower Oil 90 gm",
+            7.95
+          ],
+          [
             "Goody Sieved Tomatoes 350g",
             9.95
-          ],
-          [
-            "Goody Pasta Sauce Pesto 190 gm",
-            24.95
-          ],
-          [
-            "Goody Mayonnaise Orginal Sqz 425 ml",
-            21.95
           ],
           [
             "Goody Hot Sauce 88 ml",
             2.95
           ],
           [
+            "Goody Sieved Tomatoes 700 gm",
+            15.95
+          ],
+          [
             "Goody Sauce Smoked BBQ 250 ml",
             19.95
+          ],
+          [
+            "Goody Mayonnaise Orginal Sqz 425 ml",
+            21.95
           ],
           [
             "Goody Grape Leaves 960 gm",
@@ -3326,10 +3653,18 @@
           [
             "Goody Chili Mayonnaise 250 ml",
             17.95
+          ],
+          [
+            "Goody Mushrooms Pieces & Stems 200gm",
+            6.95
+          ],
+          [
+            "Goody Break Popcorn Pops Sour Cream 70 gm",
+            9.95
           ]
         ],
         "products_seen": 300,
-        "relevant": 55,
+        "relevant": 51,
         "matches": 0,
         "sample_names": [
           "Goody Break Popcorn Pops BBQ Curry 70 gm",
@@ -3365,27 +3700,27 @@
         ],
         "final_url": "https://ananinja.com/sa/en/product/search?q=Goody%20natural%20peanut%20butter%20no%20sugar",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Baby Care Bread & Bakery Cheese & Milk Home & Kitchen Personal Care Sweets & Specialty Coffee Gloss Coffee Bags Makeup Cheese & Milk Healthy Snacks & Food Yoghurt & Fresh Milk Skin Care Baby Bath Baby Skin & Personal Care Baby Feeding Ac",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register All Hair Care Devices Coffee Beans Black Stamp Sulalat Coffee Beans Uganda EDP EDP Plain Cheese Keto Diet Sweets Perfumes EDP Fresh Sliced Cheese Baja Cheese, Butter & Cream Chocolate & Candy Nuts & Dried Fruits Biscuits & Cake Salty Snacks ",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=757400479&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=734628532&appName=ninja-website&environment=default",
-          "https://api.ipify.org/?format=json",
+          "https://graphql.ananinja.com/graphql",
           "https://api64.ipify.org/?format=json",
+          "https://api.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797185083487&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1797277180109&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-13T21%3A04%3A44.329Z%2B0300&sent_at=2026-12-13T21%3A04%3A46.",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=734628532&appName=ninja-website&environment=default",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-14T22%3A39%3A41.229Z%2B0300&sent_at=2026-12-14T22%3A39%3A43.",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=757400479&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://api.ipify.org/?format=json",
           "https://graphql.ananinja.com/graphql",
           "https://api64.ipify.org/?format=json",
+          "https://api.ipify.org/?format=json",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU5qYzROVGxtTVRrdFlqbGlPUzAwWXpaakxXRmtPVFF0T0RJMFpXWmpNVFF5T1RCaQ%22%7D&cb=179",
+          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU4yVTVPV1F6TTJJdFkySTNaUzAwTVRrMExXRXpPVGt0T1RrNFpHVXlNREl5T0dabQ%22%7D&cb=179",
           "https://graphql.ananinja.com/graphql"
         ],
         "all_products": [
@@ -3430,20 +3765,12 @@
             12.95
           ],
           [
-            "Goody Lasagnia 500 gm",
-            11.95
-          ],
-          [
             "Goody Ketchup 425 ml",
             8.95
           ],
           [
             "Goody Whole Black Olive 240gm",
             9.95
-          ],
-          [
-            "Goody Pasta Penne Rigate (No.31) 450 gm",
-            6.95
           ],
           [
             "Goody Break Popcorn Pops Caramel 70 gm",
@@ -3454,20 +3781,12 @@
             20.95
           ],
           [
-            "Goody Pasta Conchigli 450gm",
-            6.95
+            "Goody Break Popcorn Pops BBQ Curry 70 gm",
+            9.95
           ],
           [
             "Goody Chopped Tomatoes 400 gm",
             6.95
-          ],
-          [
-            "Goody Vermicelli Nest 250 gm",
-            6.95
-          ],
-          [
-            "Goody Break Popcorn Pops BBQ Curry 70 gm",
-            9.95
           ],
           [
             "Goody Sliced Black Olive 240gm",
@@ -3482,28 +3801,32 @@
             19.95
           ],
           [
+            "Goody Sliced Green Olive 240gm",
+            9.95
+          ],
+          [
             "Goody Tuna Tenderina Jalapeno 80 gm",
             5.75
           ],
           [
-            "Goody Sliced Green Olive 240gm",
-            9.95
+            "Goody Vermicelli Nest 250 gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Conchigli 450gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Penne Rigate (No.31) 450 gm",
+            6.95
           ],
           [
             "Goody Microwavable Popcorn Butter Flavor 3 pcs 85 gm",
             13.95
           ],
           [
-            "Goody White Meat Tuna In Sunflower Oil 90 gm",
-            7.95
-          ],
-          [
             "Goody Sauce Spicy Chipotle 250ml",
             19.95
-          ],
-          [
-            "Goody Sieved Tomatoes 700 gm",
-            15.95
           ],
           [
             "Goody Break Popcorn Pops Dark Chocolate 70 gm",
@@ -3514,24 +3837,28 @@
             5.75
           ],
           [
+            "Goody White Meat Tuna In Sunflower Oil 90 gm",
+            7.95
+          ],
+          [
             "Goody Sieved Tomatoes 350g",
             9.95
-          ],
-          [
-            "Goody Pasta Sauce Pesto 190 gm",
-            24.95
-          ],
-          [
-            "Goody Mayonnaise Orginal Sqz 425 ml",
-            21.95
           ],
           [
             "Goody Hot Sauce 88 ml",
             2.95
           ],
           [
+            "Goody Sieved Tomatoes 700 gm",
+            15.95
+          ],
+          [
             "Goody Sauce Smoked BBQ 250 ml",
             19.95
+          ],
+          [
+            "Goody Mayonnaise Orginal Sqz 425 ml",
+            21.95
           ],
           [
             "Goody Grape Leaves 960 gm",
@@ -3548,10 +3875,18 @@
           [
             "Goody Chili Mayonnaise 250 ml",
             17.95
+          ],
+          [
+            "Goody Mushrooms Pieces & Stems 200gm",
+            6.95
+          ],
+          [
+            "Goody Break Popcorn Pops Sour Cream 70 gm",
+            9.95
           ]
         ],
         "products_seen": 300,
-        "relevant": 55,
+        "relevant": 51,
         "matches": 0,
         "sample_names": [
           "Goody Break Popcorn Pops BBQ Curry 70 gm",
