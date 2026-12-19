@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:32+03:00",
+  "updated": "2026-12-19T12:10+03:00",
   "items": {
     "Ocean Spray Cranberry No Sugar Added 1L": {
       "danube": {
@@ -83,11 +83,7 @@
         "status": "unreachable"
       },
       "lulu": {
-        "status": "found",
-        "price": 28.8,
-        "old_price": null,
-        "product": "Goody No Added Sugar Melty Peanut Butter Spread 454 g",
-        "url": null
+        "status": "not_found"
       },
       "ninja": {
         "status": "not_found"
@@ -115,7 +111,7 @@
         "status": "unreachable"
       },
       "lulu": {
-        "status": "unreachable"
+        "status": "not_found"
       },
       "ninja": {
         "status": "not_found"
