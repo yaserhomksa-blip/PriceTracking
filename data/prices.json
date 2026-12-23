@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:09+03:00",
+  "updated": "2026-12-23T12:55+03:00",
   "items": {
     "Ocean Spray Cranberry No Sugar Added 1L": {
       "danube": {
@@ -19,7 +19,11 @@
         "status": "unreachable"
       },
       "lulu": {
-        "status": "not_found"
+        "status": "found",
+        "price": 16.25,
+        "old_price": null,
+        "product": "Ocean Spray No Added Sugar Cranberry Drink 1 Litre",
+        "url": null
       },
       "ninja": {
         "status": "not_found"
@@ -35,7 +39,7 @@
       },
       "tamimi": {
         "status": "found",
-        "price": 28.0,
+        "price": 19.99,
         "old_price": 29.95,
         "product": "Raspberry",
         "url": "https://shop.tamimimarkets.com/en/product/raspberry-26"
