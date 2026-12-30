@@ -13,12 +13,12 @@
         },
         "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Ocean Spray Cranberry Mixed Fruit Drink No Sugar Added 1L  18.50 19 pts Out of Stock Ocean Spray Zero Sugar Cranberry Juice Drink is made with real fruit juice, delivering the crisp, refreshing taste of cranberries with no added sugar. C",
         "json_urls": [
-          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1798541705739",
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=danube.sa&ceid=c8b1f8be-0117-4944-9d32-d0de027655de&page_v",
+          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1798627344298",
           "https://cdn.tamara.co/widget-v2/assets/en.6d3177ae.json",
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=danube.sa&ceid=3202602e-1209-4f14-bb7f-549506e009c3&page_v",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1978&s=0&ref=https://danube.sa/en/products/ocean-spra",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=c3b04a41740a881a"
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1636&s=0&ref=https://danube.sa/en/products/ocean-spra",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=e7dafe4bad3d2441"
         ],
         "products_seen": 1
       }
@@ -30,12 +30,12 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
-          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
+          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
@@ -52,7 +52,7 @@
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -79,21 +79,21 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
@@ -101,7 +101,7 @@
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -128,21 +128,21 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
-          "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
+          "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
@@ -150,7 +150,7 @@
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -177,7 +177,7 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
@@ -190,16 +190,16 @@
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -226,20 +226,20 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
@@ -248,7 +248,7 @@
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -275,29 +275,29 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
-          "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
+          "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -324,29 +324,29 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
+          "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
-          "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -373,29 +373,29 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
+          "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
+          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
-          "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -440,37 +440,33 @@
         ],
         "final_url": "https://www.tamimimarkets.com/search?q=ocean%20spray%20cranberry",
         "title": "Search | Tamimi Markets",
-        "page_start": "Categories Clear العربية Select store Sign in Themari deals Imported New releases Filters Clear Special On offer 9 Brand Any brand Biona 1 Ceres 1 Dari 1 Natureland 1 Ocean Spray 9 Safeway 4 Sainsbury's 2 St. Dalfour 1 Package size 1.89L 9 10oz 1 12 x 1L 1 14oz 1 1L 2 2.83L 1 200g 1 284g 1 Show a",
+        "page_start": "Categories Clear العربية Select store Sign in Themari deals Imported New releases Filters Clear Special On offer 10 Brand Any brand Biona 1 Dari 1 Fresh Gourmet 1 Natureland 1 Ocean Spray 8 Safeway 5 Sainsbury's 2 Package size 1.89L 8 10oz 1 113g 1 14oz 1 1L 1 2.83L 1 200g 1 330ml 2 Show all (11)",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
-          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
+          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://ac.cnstrc.com/recommendations/v1/pods/popular-searches?key=key_87HUpZO6lbVJRtwV&section=Search+Suggestions&num_results=5&fmt_options%5Bvariations_return",
           "https://ac.cnstrc.com/recommendations/v1/pods/popular-products?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=30&fmt_options%5Bvariations_return_type%5D=",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
-          "https://ac.cnstrc.com/autocomplete/ocean%20spray%20cranberry?c=ciojs-client-2.94.1&key=key_87HUpZO6lbVJRtwV&i=89680ee1-ed22-42dd-a1e0-4a71901312e7&s=1&us=V152&n",
+          "https://ac.cnstrc.com/autocomplete/ocean%20spray%20cranberry?c=ciojs-client-2.94.1&key=key_87HUpZO6lbVJRtwV&i=f7c07576-dc55-4974-93b8-900d87b2d29c&s=1&us=V152&n",
           "https://ac.cnstrc.com/v1/search/ocean%20spray%20cranberry?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bgroups_max_dept"
         ],
         "all_products": [
           [
             "Ocean Spray",
-            38.99
-          ],
-          [
-            "Ocean Spray",
-            42.95
+            36.99
           ],
           [
             "Ocean Spray",
@@ -481,8 +477,8 @@
             19.95
           ]
         ],
-        "products_seen": 104,
-        "relevant": 4,
+        "products_seen": 102,
+        "relevant": 3,
         "matches": 0,
         "sample_names": [
           "Ocean Spray"
@@ -500,8 +496,8 @@
         "json_urls": [
           "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://panda.sa/api/interactions",
-          "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
+          "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://api.iconify.design/mdi.json?icons=cart%2Cheart-outline%2Cminus%2Cplus"
         ],
         "all_products": [
@@ -530,7 +526,7 @@
             11.99
           ]
         ],
-        "products_seen": 42,
+        "products_seen": 45,
         "relevant": 6,
         "matches": 0,
         "sample_names": [
@@ -552,8 +548,8 @@
         "json_urls": [
           "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://panda.sa/api/interactions",
-          "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
+          "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://api.iconify.design/mdi.json?icons=cart%2Cheart-outline%2Cminus%2Cplus"
         ],
         "all_products": [
@@ -582,7 +578,7 @@
             11.99
           ]
         ],
-        "products_seen": 50,
+        "products_seen": 48,
         "relevant": 6,
         "matches": 0,
         "sample_names": [
@@ -634,7 +630,7 @@
             11.99
           ]
         ],
-        "products_seen": 50,
+        "products_seen": 52,
         "relevant": 6,
         "matches": 0,
         "sample_names": [
@@ -652,7 +648,7 @@
         "status": 200,
         "final_url": "https://panda.sa/en/plp?search_key=cranberry+no+sugar",
         "title": "Shop Cranberry no sugar Online | Panda KSA",
-        "page_start": "Quick Delivery Express Delivery Scheduled Click & Collect Cards Store English Delivery Your address Welcome Login / Signup Shop Cranberry no sugar Cranberry no sugar 31 Products Found 22% Off 1 kg Al Osra Brown Sugar Fine 1kg Sugar & Sweeteners 11.5 8.99 1 1 kg SIS Brown Sugar 1kg Sugar & Sweet",
+        "page_start": "Quick Delivery Express Delivery Scheduled Click & Collect Cards Store English Delivery Your address Welcome Login / Signup Shop Cranberry no sugar Cranberry no sugar 31 Products Found 35% Off 2 kg Al Osra Natural Brown Sugar 2kg Sugar & Sweeteners 22.99 14.99 1 1 kg SIS Brown Sugar 1kg Sugar & ",
         "json_urls": [
           "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://panda.sa/api/interactions",
@@ -682,7 +678,7 @@
             11.99
           ]
         ],
-        "products_seen": 42,
+        "products_seen": 44,
         "relevant": 5,
         "matches": 0,
         "sample_names": [
@@ -719,8 +715,8 @@
         "title": "Shop Ocean spray cranberry Online | Panda KSA",
         "page_start": "Quick Delivery Express Delivery Scheduled Click & Collect Cards Store English Delivery Your address Welcome Login / Signup Shop Ocean spray cranberry Ocean spray cranberry 31 Products Found 32 gm Ocean Spray Cranberry Watermelon Juice 295ml Juices 11.99 1 32 gm Ocean Spray Cranberry Mango Juice ",
         "json_urls": [
-          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://panda.sa/api/interactions",
+          "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://panda.sa/api/interactions",
           "https://api.iconify.design/mdi.json?icons=cart%2Cheart-outline%2Cminus%2Cplus",
@@ -752,7 +748,7 @@
             11.99
           ]
         ],
-        "products_seen": 42,
+        "products_seen": 45,
         "relevant": 6,
         "matches": 0,
         "sample_names": [
@@ -769,10 +765,7 @@
       {
         "mode": "url",
         "url": "https://www.carrefourksa.com/mafsau/en/search?keyword=ocean+spray+cranberry",
-        "status": 403,
-        "final_url": "https://www.carrefourksa.com/mafsau/en/search?keyword=ocean+spray+cranberry",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en/search?\" on this server. Reference #18.6aa71002.1798541910.254f9110 https://errors.edgesuite.net/18.6aa71002.1798541910.254f9110",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en/search?keyword=ocean+spray+cranberry\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -783,10 +776,7 @@
       {
         "mode": "url",
         "url": "https://www.carrefourksa.com/mafsau/en/search?keyword=ocean+spray+no+sugar",
-        "status": 403,
-        "final_url": "https://www.carrefourksa.com/mafsau/en/search?keyword=ocean+spray+no+sugar",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en/search?\" on this server. Reference #18.66a71002.1798541920.1d7e9307 https://errors.edgesuite.net/18.66a71002.1798541920.1d7e9307",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en/search?keyword=ocean+spray+no+sugar\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -797,10 +787,7 @@
       {
         "mode": "url",
         "url": "https://www.carrefourksa.com/mafsau/en/search?keyword=ocean+spray",
-        "status": 403,
-        "final_url": "https://www.carrefourksa.com/mafsau/en/search?keyword=ocean+spray",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en/search?\" on this server. Reference #18.6aa71002.1798541929.2550ce78 https://errors.edgesuite.net/18.6aa71002.1798541929.2550ce78",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en/search?keyword=ocean+spray\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -811,10 +798,7 @@
       {
         "mode": "url",
         "url": "https://www.carrefourksa.com/mafsau/en/search?keyword=cranberry+no+sugar",
-        "status": 403,
-        "final_url": "https://www.carrefourksa.com/mafsau/en/search?keyword=cranberry+no+sugar",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en/search?\" on this server. Reference #18.66a71002.1798541938.1d7ff6b8 https://errors.edgesuite.net/18.66a71002.1798541938.1d7ff6b8",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en/search?keyword=cranberry+no+sugar\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -825,12 +809,7 @@
       {
         "mode": "box",
         "url": "https://www.carrefourksa.com/mafsau/en",
-        "status": 403,
-        "inputs": [],
-        "error": "no search box found",
-        "final_url": "https://www.carrefourksa.com/mafsau/en",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en\" on this server. Reference #18.66a71002.1798541947.1d80926d https://errors.edgesuite.net/18.66a71002.1798541947.1d80926d",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -845,16 +824,40 @@
         "url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=ocean+spray+cranberry",
         "status": 200,
         "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=ocean+spray+cranberry",
-        "title": "Attention Required! | Cloudflare",
-        "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
+        "title": "ocean spray cranberry | LuLu KSA",
+        "page_start": "HYPERMARKET MINUTES Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Anti-Perspirant (140) Eau de Parfum (97) Hair Oil (79) Hair Cream (49) Aerosols (39) View All Brand Adidas (10) Adriana (1) Afnan (6) Ahmed (10) Air Wick (5) ",
         "json_urls": [
-          "https://gcc.luluhypermarket.com/api/auth/session"
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
+          "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17986278",
+          "https://ph-analytics.luluhypermarket.com/e/"
         ],
-        "all_products": [],
-        "products_seen": 0,
-        "relevant": 0,
+        "all_products": [
+          [
+            "Ocean Spray",
+            16.25
+          ],
+          [
+            "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+            16.25
+          ],
+          [
+            "Ocean Spray",
+            1.89
+          ]
+        ],
+        "products_seen": 29,
+        "relevant": 3,
         "matches": 0,
-        "sample_names": []
+        "sample_names": [
+          "Ocean Spray",
+          "Ocean Spray Cranberry Classic Juice Drink 1 Litre"
+        ]
       },
       {
         "mode": "url",
@@ -864,9 +867,8 @@
         "title": "Attention Required! | Cloudflare",
         "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
         "json_urls": [
-          "https://gcc.luluhypermarket.com/api/auth/session",
-          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
-          "https://ph-analytics.luluhypermarket.com/e/"
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://gcc.luluhypermarket.com/api/auth/session"
         ],
         "all_products": [],
         "products_seen": 0,
@@ -880,21 +882,24 @@
         "status": 200,
         "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=ocean+spray",
         "title": "ocean spray | LuLu KSA",
-        "page_start": "HYPERMARKET MINUTES Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Anti-Perspirant (139) Eau de Parfum (97) Hair Oil (79) Hair Cream (49) Aerosols (40) View All Brand Adidas (10) Adriana (1) Afnan (6) Ahmed (10) Air Wick (6) ",
+        "page_start": "HYPERMARKET MINUTES Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Anti-Perspirant (143) Eau de Parfum (98) Hair Oil (86) Aerosols (51) Hair Cream (48) View All Brand ABC (1) Adidas (7) Adriana (1) Afnan (7) Ahmed (11) View A",
         "json_urls": [
           "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
           "https://ph-analytics.luluhypermarket.com/e/",
-          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
           "https://gcc.luluhypermarket.com/api/client/list/?search_text=ocean+spray&page_size=20",
           "https://ph-analytics.luluhypermarket.com/e/",
           "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
           "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
-          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17985419",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17986278",
           "https://ph-analytics.luluhypermarket.com/e/"
         ],
         "all_products": [
           [
             "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
+            16.25
+          ],
+          [
+            "Ocean Spray No Added Sugar Cranberry Drink 1 Litre",
             16.25
           ],
           [
@@ -906,10 +911,6 @@
             38.3
           ],
           [
-            "Ocean Spray Diet Cranberry & Pomegranate Juice Drink 1.89 Litres",
-            38.3
-          ],
-          [
             "Ocean Spray Cranberry & Raspberry Juice Drink 1.89 Litres",
             38.3
           ],
@@ -918,8 +919,12 @@
             38.3
           ],
           [
-            "Ocean Spray Diet Cranberry Juice Drink 1.89 Litres",
-            38.3
+            "Ocean Spray Zero Sugar Sparkling Cranberry Drink 340 ml",
+            10.25
+          ],
+          [
+            "Ocean Spray Sparkling Cranberry Drink 340 ml",
+            10.25
           ],
           [
             "Ocean Spray",
@@ -930,84 +935,45 @@
             16.25
           ],
           [
+            "Ocean Spray No Added Sugar Cranberry Drink 1 Litre",
+            16.25
+          ],
+          [
             "Ocean Spray",
             1.89
+          ],
+          [
+            "Ocean Spray",
+            10.25
+          ],
+          [
+            "Ocean SpraySugar Free",
+            10.25
+          ],
+          [
+            "Ocean Spray Zero Sugar Sparkling Cranberry Drink 340 ml",
+            10.25
+          ],
+          [
+            "Ocean Spray Sparkling Cranberry Drink 340 ml",
+            10.25
           ]
         ],
-        "products_seen": 48,
-        "relevant": 10,
-        "matches": 0,
+        "products_seen": 54,
+        "relevant": 16,
+        "matches": 2,
         "sample_names": [
           "Ocean Spray",
           "Ocean Spray Cranberry & Cherry Juice Drink 1.89 Litres",
           "Ocean Spray Cranberry & Raspberry Juice Drink 1.89 Litres",
           "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
-          "Ocean Spray Diet Cranberry & Pomegranate Juice Drink 1.89 Litres",
-          "Ocean Spray Diet Cranberry Juice Drink 1.89 Litres",
           "Ocean Spray Light Cranberry Juice Drink With 2 Other Juices 1.89 Litres",
-          "Ocean Spray The Original Cranberry Juice Cocktail 1.89 Litres"
+          "Ocean Spray No Added Sugar Cranberry Drink 1 Litre",
+          "Ocean Spray Sparkling Cranberry Drink 340 ml",
+          "Ocean Spray The Original Cranberry Juice Cocktail 1.89 Litres",
+          "Ocean Spray Zero Sugar Sparkling Cranberry Drink 340 ml",
+          "Ocean SpraySugar Free"
         ]
-      },
-      {
-        "mode": "url",
-        "url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=cranberry+no+sugar",
-        "status": 200,
-        "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=cranberry+no+sugar",
-        "title": "cranberry | LuLu KSA",
-        "page_start": "HYPERMARKET MINUTES Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Long Life Juices (11) Cookies (3) Non Alcoholic Beer (1) Berries (1) Cereal Bars (1) View All Brand Ardo (1) Carman's (1) Ceres (1) Dorset (1) Fresh (1) View ",
-        "json_urls": [
-          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
-          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
-          "https://gcc.luluhypermarket.com/api/auth/session",
-          "https://gcc.luluhypermarket.com/api/client/v2/ffc/?options=%7B%22contentType%22%3A%22application%2Fjson%22%7D",
-          "https://ph-analytics.luluhypermarket.com/e/",
-          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
-          "https://ph-analytics.luluhypermarket.com/e/",
-          "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
-          "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
-          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17985420",
-          "https://ph-analytics.luluhypermarket.com/e/"
-        ],
-        "all_products": [
-          [
-            "Ocean Spray",
-            16.25
-          ],
-          [
-            "Ocean Spray Cranberry Classic Juice Drink 1 Litre",
-            16.25
-          ],
-          [
-            "Ocean Spray",
-            1.89
-          ]
-        ],
-        "products_seen": 39,
-        "relevant": 3,
-        "matches": 0,
-        "sample_names": [
-          "Ocean Spray",
-          "Ocean Spray Cranberry Classic Juice Drink 1 Litre"
-        ]
-      },
-      {
-        "mode": "box",
-        "url": "https://gcc.luluhypermarket.com/en-sa",
-        "status": 200,
-        "inputs": [],
-        "error": "no search box found",
-        "final_url": "https://gcc.luluhypermarket.com/en-sa/",
-        "title": "Attention Required! | Cloudflare",
-        "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
-        "json_urls": [
-          "https://gcc.luluhypermarket.com/api/auth/session",
-          "https://gcc.luluhypermarket.com/api/app-config?country=sa"
-        ],
-        "all_products": [],
-        "products_seen": 0,
-        "relevant": 0,
-        "matches": 0,
-        "sample_names": []
       }
     ],
     "ninja": [
@@ -1021,13 +987,13 @@
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=196537459&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=986814167&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542053645&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798627865793&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A00%3A55.258Z%2B0300&sent_at=2026-12-29T14%3A00%3A57."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T13%3A51%3A06.672Z%2B0300&sent_at=2026-12-30T13%3A51%3A08.",
+          "https://graphql.ananinja.com/graphql"
         ],
         "all_products": [
           [
@@ -1052,13 +1018,13 @@
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=997837329&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=286598224&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542079757&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798627892350&dep=2%2CPAGE_LOAD",
           "https://graphql.ananinja.com/graphql",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A01%3A21.174Z%2B0300&sent_at=2026-12-29T14%3A01%3A23."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T13%3A51%3A33.308Z%2B0300&sent_at=2026-12-30T13%3A51%3A35."
         ],
         "all_products": [
           [
@@ -1083,13 +1049,13 @@
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=491471546&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=221310985&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542104875&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798627929146&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A01%3A46.363Z%2B0300&sent_at=2026-12-29T14%3A01%3A48."
+          "https://graphql.ananinja.com/graphql",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T13%3A52%3A09.685Z%2B0300&sent_at=2026-12-30T13%3A52%3A11."
         ],
         "all_products": [
           [
@@ -1113,14 +1079,14 @@
         "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Best Offers Mehbaj Al-Bustan Baja Seeds Mixed Nuts Dried Fruits Healthy Bakery Gluten Free Imported Bakery Ice Cream Sticks Sliced Bread Dried Snacks Croissant Cakes Maamoul Rusk Best Offers Perfumes",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=539497900&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=591576086&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542136097&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798627955850&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A02%3A17.188Z%2B0300&sent_at=2026-12-29T14%3A02%3A19."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T13%3A52%3A36.687Z%2B0300&sent_at=2026-12-30T13%3A52%3A38.",
+          "https://graphql.ananinja.com/graphql"
         ],
         "all_products": [
           [
@@ -1151,23 +1117,23 @@
         ],
         "final_url": "https://ananinja.com/sa/en/search?q=ocean+spray+cranberry&vertical=RETAIL",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Mehbaj Mixed Nuts Dried Fruits Condoms Beard Care Premium Deodorant Kitchen Cleansers Floor Cleansers & Disinfectants Spary Best Offers Best Offers Roll Stick Organic Kitchen Cleaning Cheese & Milk C",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Mehbaj Mixed Nuts Dried Fruits Condoms Kitchen Cleansers Floor Cleansers & Disinfectants Best Offers Best Offers Roll Stick Organic Kitchen Cleaning Cheese & Milk Cheese & Milk Home Cleaning Cakes & ",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=425015815&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=554970127&appName=ninja-website&environment=default",
+          "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542159921&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798627980134&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://graphql.ananinja.com/graphql",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A02%3A41.217Z%2B0300&sent_at=2026-12-29T14%3A02%3A43.",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=425015815&appName=ninja-website&environment=default",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T13%3A53%3A00.969Z%2B0300&sent_at=2026-12-30T13%3A53%3A02.",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=554970127&appName=ninja-website&environment=default",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU5UWm1Zemd4TkRVdE5tVTBaQzAwWWpRMExXSmpNakF0WW1FM05qQTBPVEpqTkdFMw%22%7D&cb=179",
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPVpUTmtaR1ptTVdVdFlqTm1PQzAwT1dSakxUZ3dNRGt0TURrd1kyVmhOalZrTUdGaw%22%7D&cb=179",
           "https://graphql.ananinja.com/graphql"
         ],
         "all_products": [],
@@ -1180,7 +1146,6 @@
           "Ady Elixir Moroccan Mint & Sicilian Lemon 250 ml",
           "AlRabie Juice+ Apple & Blueberry 18 pcs 250 ml",
           "AlRabie Juice+ Apple & Guava 18 pcs 250 ml",
-          "AlRabie Juice+ Mango & Apple 18 pcs 250 ml",
           "Almarai Farm's Select Beetroot Juice 1 L",
           "Almarai Farm’S Select Juice Pineapple 1 L",
           "Almarai Nectar Apple Carton (18 x 140ml)",
@@ -1188,8 +1153,9 @@
           "Almarai Nectar Mango & Grape 18 pcs 140 ml",
           "Almarai Nectar Mixed Fruit Carton (18 x 140ml)",
           "Almarai Nectar Orange Mix Fruit Carton (18 x 140ml)",
-          "Almehbaj Dried Cranberry 200 gm",
-          "Alrabie 100% Mixed Fruit & Orange Juice No Added Sugar 1 L"
+          "Alrabie 100% Mixed Fruit & Orange Juice No Added Sugar 1 L",
+          "Alrabie 100% Mixed Fruit & Orange Juice No Added Sugar 18 pcs 185 ml",
+          "Alrabie 100% Mixed Fruit & Orange Juice No Added Sugar 185 ml"
         ]
       }
     ]
@@ -1208,12 +1174,12 @@
         },
         "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Dari Frozen Raspberry 350g  32.50 33 pts Quantity Add To Cart With Dari Frozen Raspberry, you can shop for Raspberry anytime of the year despite the season. It is packed in such a way that the nutrient value is not altered. RATING No re",
         "json_urls": [
-          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1798542209750",
-          "https://cdn.tamara.co/widget-v2/assets/en.6d3177ae.json",
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=danube.sa&ceid=43f69203-9392-45f6-93af-a07f78636c4d&page_v",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=ef57bac5a388f970",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=2650&s=0&ref=https://danube.sa/en/products/rz-byry-tw"
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=danube.sa&ceid=46e1060a-606f-456a-b0cd-d65bc0a5d07a&page_v",
+          "https://cdn.tamara.co/merchant_widget_config/3070c8ff-4950-4300-9f1f-2838131d129e_sa_sar_tamara_summary.json?v=1798628032887",
+          "https://cdn.tamara.co/widget-v2/assets/en.6d3177ae.json",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1674&s=0&ref=https://danube.sa/en/products/rz-byry-tw",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=c687fe4ff1c17929"
         ],
         "products_seen": 1
       }
@@ -1227,18 +1193,18 @@
         "title": "Raspberry - 125g | Tamimi Markets",
         "product_read": {
           "name": "Raspberry",
-          "price": 17,
+          "price": 19.99,
           "old_price": 29.95,
           "out_of_stock": false
         },
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases FRESH FRUITS & VEGETABLES FRUITS Raspberry 125g Driscoll's USA Article No: 336599 ⃁ 17.00 / 125g -43% ⃁ 29.95 Size options 125g ⃁29.95 -43% ⃁17.00 Add to Cart Similar products View All 20.40 -15% 23.95 Driscoll's U",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases FRESH FRUITS & VEGETABLES FRUITS Raspberry 125g Driscoll's USA Article No: 336599 ⃁ 19.99 / 125g -33% ⃁ 29.95 Size options 125g ⃁29.95 -33% ⃁19.99 Add to Cart Similar products View All 21.99 -8% 23.95 Driscoll's Us",
         "json_urls": [
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations",
           "https://ac.cnstrc.com/recommendations/v1/pods/best-pairs-with?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=12&fmt_options%5Bvariations_return_type%5D=a",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch"
         ],
@@ -1252,12 +1218,12 @@
         "status": 200,
         "final_url": "https://panda.sa/en/plp?search_key=dari+raspberry",
         "title": "Shop Dari raspberry Online | Panda KSA",
-        "page_start": "Quick Delivery Express Delivery Scheduled Click & Collect Cards Store English Delivery Your address Welcome Login / Signup Shop Dari raspberry Dari raspberry 31 Products Found 350 gm Dari Frozen Raspberries 350g Fruits & Vegetables 27.99 1 44% Off 400 gm Dari Okra Fine 400g Fruits & Vegetables ",
+        "page_start": "Quick Delivery Express Delivery Scheduled Click & Collect Cards Store English Delivery Your address Welcome Login / Signup Shop Dari raspberry Dari raspberry 31 Products Found 350 gm Dari Frozen Raspberries 350g Fruits & Vegetables 27.99 1 35% Off 180 gm Dari Turkish Labneh 180g Cheese & Labneh ",
         "json_urls": [
           "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://panda.sa/api/interactions",
-          "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
           "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
+          "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
           "https://api.iconify.design/mdi.json?icons=cart%2Cchevron-down%2Cheart-outline%2Cminus%2Cplus",
           "https://api.iconify.design/ic.json?icons=round-arrow-drop-down"
         ],
@@ -1267,55 +1233,43 @@
             27.99
           ],
           [
-            "Dari Okra Fine 400g",
+            "Dari Frozen French Fries 2kg",
+            30.99
+          ],
+          [
+            "Dari Sweet Corn Kernels 400g",
             8.99
           ],
           [
-            "Dari Frozen Peas 400g",
-            8.99
+            "Dari Totapuri Mango Pulp 1kg",
+            17.99
           ],
           [
-            "Dari Frozen Green Beans 400g",
-            8.99
-          ],
-          [
-            "Dari Frozen Peas & Carrots 400g",
-            8.99
-          ],
-          [
-            "Dari Fresh Chicken Breast Fillet Boneless Skinless 450g",
-            16.99
-          ],
-          [
-            "Dari Baklava Filo Dough 450g",
-            16.99
-          ],
-          [
-            "Dari Tropical Mix 350g",
+            "Dari Frozen Blackberries 350g",
             24.99
           ],
           [
-            "Dari Aloha Mixchunks 350g",
-            19.99
-          ],
-          [
-            "Dari Medium Shrimps 400g",
+            "Dari Mozzarella Analogue Cheese 900g",
             26.99
           ],
           [
-            "Dari Frozen Puff Pastry 800g",
-            21.99
+            "Dari Frozen Puff Pastry 400g",
+            11.99
           ],
           [
-            "Dari Frozen Tender Chicken Breast 2kg",
-            60.99
+            "Dari Frozen Cranberry 350g",
+            23.99
           ],
           [
-            "Dari Very Berry 350g",
+            "Dari Black Forest Frozen Fruit 350g",
             24.99
           ],
           [
-            "Dari Frozen Blueberries 350g",
+            "Dari Frozen Sweet Cherries 350g",
+            24.99
+          ],
+          [
+            "Dari Frozen Sour Cherries 350g",
             24.99
           ],
           [
@@ -1331,41 +1285,45 @@
             21.25
           ],
           [
-            "Dari Chicken Pizza 320 gm",
-            23.99
+            "Dari Frozen Tender Chicken Breast 1kg",
+            29.99
           ],
           [
-            "Dari Vegetarian Pizza 320 gm",
-            23.99
+            "Dari Lamb Mince 400G",
+            9.99
           ],
           [
-            "Dari Mushroom Pesto Pizza 400g",
-            23.99
+            "Dari Guava Pulp (1kg)",
+            16.99
           ],
           [
-            "Dari Four Cheese Pizza 400g",
-            23.99
+            "Dari Tropical Mix 350g",
+            24.99
+          ],
+          [
+            "Dari Shredded Mozzarella Cheese 450g",
+            25.99
           ]
         ],
         "products_seen": 43,
-        "relevant": 21,
+        "relevant": 19,
         "matches": 1,
         "sample_names": [
-          "Dari Aloha Mixchunks 350g",
-          "Dari Baklava Filo Dough 450g",
+          "Dari Black Forest Frozen Fruit 350g",
           "Dari Cheese White Feta 400+100g",
-          "Dari Chicken Pizza 320 gm",
-          "Dari Four Cheese Pizza 400g",
           "Dari Fresh Chicken Bag 900g",
-          "Dari Fresh Chicken Breast Fillet Boneless Skinless 450g",
-          "Dari Frozen Blueberries 350g",
-          "Dari Frozen Green Beans 400g",
-          "Dari Frozen Peas & Carrots 400g",
-          "Dari Frozen Peas 400g",
-          "Dari Frozen Puff Pastry 800g",
+          "Dari Frozen Blackberries 350g",
+          "Dari Frozen Cranberry 350g",
+          "Dari Frozen French Fries 2kg",
+          "Dari Frozen Puff Pastry 400g",
           "Dari Frozen Raspberries 350g",
-          "Dari Frozen Tender Chicken Breast 2kg",
-          "Dari Halloumi Burger Slice 200G"
+          "Dari Frozen Sour Cherries 350g",
+          "Dari Frozen Sweet Cherries 350g",
+          "Dari Frozen Tender Chicken Breast 1kg",
+          "Dari Guava Pulp (1kg)",
+          "Dari Halloumi Burger Slice 200G",
+          "Dari Lamb Mince 400G",
+          "Dari Mozzarella Analogue Cheese 900g"
         ]
       }
     ],
@@ -1373,16 +1331,31 @@
       {
         "mode": "product",
         "url": "https://www.carrefourksa.com/mafsau/en/frozen-fruits/dari-rasberry-350g/p/644122",
-        "status": 403,
-        "final_url": "https://www.carrefourksa.com/mafsau/en/frozen-fruits/dari-rasberry-350g/p/644122",
-        "title": "Access Denied",
-        "product_read": {
-          "name": "Access Denied",
-          "price": null
-        },
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en/frozen-fruits/dari-rasberry-350g/p/644122\" on this server. Reference #18.66a71002.1798542248.1d9637a6 https://errors.edgesuite.net/18.66a71002.1798542248.1d9637a6",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en/frozen-fruits/dari-rasberry-350g/p/644122\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
-        "products_seen": 1
+        "products_seen": 0
+      },
+      {
+        "mode": "url",
+        "url": "https://www.carrefourksa.com/mafsau/en/search?keyword=dari+raspberry",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en/search?keyword=dari+raspberry\", waiting until \"domcontentloaded\"\n",
+        "json_urls": [],
+        "all_products": [],
+        "products_seen": 0,
+        "relevant": 0,
+        "matches": 0,
+        "sample_names": []
+      },
+      {
+        "mode": "box",
+        "url": "https://www.carrefourksa.com/mafsau/en",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en\", waiting until \"domcontentloaded\"\n",
+        "json_urls": [],
+        "all_products": [],
+        "products_seen": 0,
+        "relevant": 0,
+        "matches": 0,
+        "sample_names": []
       }
     ],
     "lulu": [
@@ -1400,16 +1373,17 @@
         "json_urls": [
           "https://gcc.luluhypermarket.com/api/auth/session",
           "https://gcc.luluhypermarket.com/api/app-config?country=sa",
-          "https://gcc.luluhypermarket.com/api/client/products/202056/similar-by-id/?page_size=20",
-          "https://ph-analytics.luluhypermarket.com/e/",
-          "https://gcc.luluhypermarket.com/api/client/v2/ffc/?options=%7B%22contentType%22%3A%22application%2Fjson%22%7D",
+          "https://gcc.luluhypermarket.com/api/rate-review/product-review-rating/?sku=1710223&status=approved",
           "https://media.flixcar.com/modular/web-api/d2/14565/6281051007345Z2NjLmx1bHVoeXBlcm1hcmtldC5jb20/t.json?mpn=&ean=6281051007345&distId=14565&iso=d2&flIso=",
-          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://gcc.luluhypermarket.com/api/rate-review/product-review/?sku=1710223&status=approved&limit=2",
+          "https://gcc.luluhypermarket.com/api/client/v2/ffc/?options=%7B%22contentType%22%3A%22application%2Fjson%22%7D",
           "https://availability.loadbee.com/v3/EAN/6281051007345/en_AE?template=default&apiKey=9TJp7BxWvds4ndCTCCrn4J9fkcPH9rz9&__integration=v2026-06-02&payload=eyJyZWYiO",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
           "https://ph-analytics.luluhypermarket.com/e/",
           "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
           "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
-          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17985422",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17986282",
           "https://ph-analytics.luluhypermarket.com/e/"
         ],
         "products_seen": 1
@@ -1422,17 +1396,17 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=dari+raspberry",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Berries Around the world Ice Cream Bars Ice Cream Sticks Ice Cream Bites Cups & Tubs Popsicle Frozen Poultry Parts Greek Yoghurt Frozen Vegetables Baby Food & Cereals Ready Meals Frozen Frozen Pizza ",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Around the world Ice Cream Bars Ice Cream Sticks Ice Cream Bites Cups & Tubs Popsicle Frozen Poultry Parts Greek Yoghurt Frozen Vegetables Baby Food & Cereals Ready Meals Frozen Frozen Pizza Ready Me",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=275334343&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=418029076&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542289508&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798628235257&dep=2%2CPAGE_LOAD",
           "https://graphql.ananinja.com/graphql",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A04%3A50.798Z%2B0300&sent_at=2026-12-29T14%3A04%3A52."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T13%3A57%3A16.042Z%2B0300&sent_at=2026-12-30T13%3A57%3A18."
         ],
         "all_products": [
           [
@@ -1464,10 +1438,6 @@
             22.95
           ],
           [
-            "Dari Chicken Breast Tenderized 2 kg",
-            38.95
-          ],
-          [
             "Dari Mushroom And Truffle Oil 320 gm",
             20.5
           ],
@@ -1484,12 +1454,12 @@
             19.95
           ],
           [
-            "Dari Four Cheese Pizza 320 gm",
-            20.5
+            "Dari Chicken Breast Tenderized 2 kg",
+            38.95
           ],
           [
-            "Dari Halloumi Cheese Slices 200 gm",
-            18.95
+            "Dari Four Cheese Pizza 320 gm",
+            20.5
           ],
           [
             "Dari Mozarilla Cheese Shredded 450 gr",
@@ -1506,14 +1476,6 @@
           [
             "Dari Puff Pastry 400 gm",
             11.95
-          ],
-          [
-            "Dari Mozarilla Cheese Shreded 180 gr",
-            11.95
-          ],
-          [
-            "Dari Plain Paratha 5 Pcs 400 gm",
-            7.95
           ],
           [
             "Dari Molokhia 400 gm",
@@ -1536,6 +1498,10 @@
             36.95
           ],
           [
+            "Dari Halloumi Cheese Slices 200 gm",
+            18.95
+          ],
+          [
             "Dari Full Fat Halloumi Cheese 200 gm",
             18.95
           ],
@@ -1544,12 +1510,16 @@
             49.95
           ],
           [
-            "Dari Labneh 180 gr",
+            "Dari Mozarilla Cheese Shreded 180 gr",
+            11.95
+          ],
+          [
+            "Dari Plain Paratha 5 Pcs 400 gm",
             7.95
           ]
         ],
-        "products_seen": 154,
-        "relevant": 28,
+        "products_seen": 153,
+        "relevant": 27,
         "matches": 0,
         "sample_names": [
           "Dari Analogue Spredable Cream Cheese 900 gm",
@@ -1564,9 +1534,9 @@
           "Dari Full Fat Halloumi Cheese 200 gm",
           "Dari Halloumi Cheese Slices 200 gm",
           "Dari Halloumi Cheese With Red Chilli 200 gm",
-          "Dari Labneh 180 gr",
           "Dari Labneh 375 gm",
-          "Dari Low Fat Halloumi Cheese 200 gm"
+          "Dari Low Fat Halloumi Cheese 200 gm",
+          "Dari Mayonnaise Light 300 ml"
         ]
       },
       {
@@ -1585,22 +1555,22 @@
         ],
         "final_url": "https://ananinja.com/sa/en/search?q=dari+raspberry&vertical=RETAIL",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Berries Around the world Ice Cream Bars Ice Cream Sticks Ice Cream Bites Cups & Tubs Popsicle Cakes Whole Frozen Poultry Frozen Poultry Parts Greek Yoghurt Frozen Vegetables Baby Food & Cereals Ready",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Berries Around the world Ice Cream Bars Ice Cream Sticks Ice Cream Bites Cups & Tubs Popsicle Cakes Family Pack Whole Frozen Poultry Frozen Poultry Parts Greek Yoghurt Frozen Vegetables Baby Food & C",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=620711221&appName=ninja-website&environment=default",
+          "https://graphql.ananinja.com/graphql",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=840345391&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542313553&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798628261029&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A05%3A14.553Z%2B0300&sent_at=2026-12-29T14%3A05%3A16.",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=620711221&appName=ninja-website&environment=default",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T13%3A57%3A42.138Z%2B0300&sent_at=2026-12-30T13%3A57%3A44.",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=840345391&appName=ninja-website&environment=default",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU4yTXlZbVV4WVdZdFpqUmxaUzAwTlRJMkxUbGtOekV0TURsaU9EZGlOREJpT0RNeA%22%7D&cb=179",
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU56Y3lOR0poTmpNdE1tUmxOaTAwWldRekxUaGxOMk10TnpJeVlXSmtOVGxsWWpObQ%22%7D&cb=179",
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql"
         ],
@@ -1630,16 +1600,16 @@
             20.5
           ],
           [
-            "Dari Full Fat Labneh 700 gm",
-            15.95
-          ],
-          [
             "Dari Analogue White Cheese 500 gm",
             9.95
           ],
           [
             "Dari Analogue Spredable Cream Cheese 900 gm",
             16.95
+          ],
+          [
+            "Dari Full Fat Labneh 700 gm",
+            15.95
           ],
           [
             "Dari Frozen Aloha Mix Chunks 350 gm",
@@ -1650,12 +1620,12 @@
             22.95
           ],
           [
-            "Dari Whole Chicken Frozen 1200 gm",
-            19.95
-          ],
-          [
             "Dari Ready to Eat Beef Lasagna 425 gm",
             20.5
+          ],
+          [
+            "Dari Whole Chicken Frozen 1200 gm",
+            19.95
           ],
           [
             "Dari Mushroom And Truffle Oil 320 gm",
@@ -1686,20 +1656,20 @@
             3.95
           ],
           [
-            "Dari Medium Frozen Shrimp 400 gm",
-            36.95
-          ],
-          [
             "Dari Frozen Whole Chicken 1000 gm",
             21.95
           ],
           [
-            "Dari Canned Red Beans Kidney 400 gm",
-            3.95
+            "Dari Medium Frozen Shrimp 400 gm",
+            36.95
           ],
           [
             "Dari Whole Chicken Frozen 1100 gm",
             22.95
+          ],
+          [
+            "Dari Canned Red Beans Kidney 400 gm",
+            3.95
           ],
           [
             "Dari Labneh 180 gr",
@@ -1726,24 +1696,24 @@
             18.95
           ],
           [
-            "Dari Cream Cheese Spredable Promo Pack 2 pcs 500 gm",
-            18.95
+            "Dari Puff Pastry 400 gm",
+            11.95
           ],
           [
             "Dari Mozarilla Cheese Analogue Shredded 900 g",
             49.95
           ],
           [
-            "Dari Molokhia 400 gm",
-            7.25
-          ],
-          [
-            "Dari Puff Pastry 400 gm",
-            11.95
+            "Dari Cream Cheese Spredable Promo Pack 2 pcs 500 gm",
+            18.95
           ],
           [
             "Dari Whole Chicken Frozen 900 gm",
             20.95
+          ],
+          [
+            "Dari Whole Frozen Chicken 10 PCs 900 gm",
+            204.95
           ]
         ],
         "products_seen": 209,
@@ -1777,13 +1747,13 @@
         "status": 200,
         "final_url": "https://www.danube.sa/en/search?query=goody+peanut+butter",
         "title": "Danube - Danube",
-        "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By BigBag (2) Chefz (33) Departments (44) Doos (30) Hungerstation (23) Jahez V2 (33) Mrsool (4) Mrsool V2 (11) Recommended Products (1) Price  0.00 -  8.00  8.00 -  16.00  16.00 -  24.00  24.00 -  32.00",
+        "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By BigBag (2) Chefz (41) Departments (52) Doos (38) Hungerstation (31) Jahez V2 (41) Mrsool (4) Mrsool V2 (19) Recommended Products (1) Price  0.00 -  8.00  8.00 -  16.00  16.00 -  24.00  24.00 -  32.00",
         "json_urls": [
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=e01e6fee-59ab-4865-a8fc-77c9c9bc0d04&pa",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=0baf5444-2483-4e8c-852d-fe9084405ad9&pa",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1172&s=0&ref=https://www.danube.sa/en/search&ptid=c7d",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=3fd1029b93ce8411",
           "https://1d2iewlqad-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20vanilla%20JavaScript%20(lite)%203.27.0%3Binstantsearch.js%202.10.3%3BJS%2",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1780&s=0&ref=https://www.danube.sa/en/search&ptid=ece",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=c8630df1891d0d94",
           "https://www.danube.sa/en/store_selector"
         ],
         "all_products": [
@@ -1808,10 +1778,10 @@
         "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By Chefz (6) Departments (6) Doos (6) Hungerstation (6) Jahez V2 (6) Mrsool (2) Mrsool V2 (3) Price  0.00 -  16.00  16.00 -  19.00  19.00 -  22.00  22.00 -  25.00  25.00 -  28.00  28.00 or greater",
         "json_urls": [
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=cfedae5c-8f32-43d3-83d4-1bdd2a52dcb2&pa",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=9d7fadf7-6440-455a-974c-75080dffb586&pa",
           "https://1d2iewlqad-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20vanilla%20JavaScript%20(lite)%203.27.0%3Binstantsearch.js%202.10.3%3BJS%2",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=940&s=0&ref=https://www.danube.sa/en/search&ptid=5474",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=e20d9806125416a0",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=993&s=0&ref=https://www.danube.sa/en/search&ptid=5d45",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=294c09ded20f10cb",
           "https://www.danube.sa/en/store_selector"
         ],
         "all_products": [],
@@ -1835,10 +1805,10 @@
         "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By BigBag (8) Brands (1) Chefz (25) Departments (26) Doos (25) Hungerstation (25) Jahez (10) Jahez V2 (25) Mrsool (15) Mrsool V2 (24) Price  0.00 -  1.00  1.00 -  10.00  10.00 -  19.00  19.00 -  28.00 ",
         "json_urls": [
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=8f09437c-9fbe-4c7b-9196-da2b96dc8f22&pa",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=a38e47c3-dfd3-41b5-9c87-bbf1e1565ecf&pa",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=35286348e5bdf534",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1312&s=0&ref=https://www.danube.sa/en/search&ptid=64b",
           "https://1d2iewlqad-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20vanilla%20JavaScript%20(lite)%203.27.0%3Binstantsearch.js%202.10.3%3BJS%2",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1348&s=0&ref=https://www.danube.sa/en/search&ptid=0a0",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=b9c7be540630fa87",
           "https://www.danube.sa/en/store_selector"
         ],
         "all_products": [
@@ -1860,13 +1830,13 @@
         "status": 200,
         "final_url": "https://www.danube.sa/en/search?query=goody+peanut",
         "title": "Danube - Danube",
-        "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By BigBag (2) Chefz (48) Departments (65) Doos (43) Hungerstation (32) Jahez V2 (48) Mrsool (4) Mrsool V2 (15) Recommended Products (2) Price  0.00 -  3.00  3.00 -  11.00  11.00 -  19.00  19.00 -  27.00",
+        "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By BigBag (2) Chefz (56) Departments (73) Doos (51) Hungerstation (40) Jahez V2 (56) Mrsool (4) Mrsool V2 (23) Recommended Products (2) Price  0.00 -  3.00  3.00 -  11.00  11.00 -  19.00  19.00 -  27.00",
         "json_urls": [
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=1eac5da9-519d-4615-add5-707d5bbf68ce&pa",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=880fc282-cc4f-4998-854a-a4e167e0aafd&pa",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1048&s=0&ref=https://www.danube.sa/en/search&ptid=e15",
           "https://1d2iewlqad-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20vanilla%20JavaScript%20(lite)%203.27.0%3Binstantsearch.js%202.10.3%3BJS%2",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1010&s=0&ref=https://www.danube.sa/en/search&ptid=1d1",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=15cb16543d3fce3b",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=ddfbe751b123b998",
           "https://www.danube.sa/en/store_selector"
         ],
         "all_products": [
@@ -2005,9 +1975,9 @@
         "error": "TimeoutError: ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\nattempting click action\n  -   waiting for element to be visible, enabled and stable\n  -   element is visible, enabled and stable\n  -   scrollin",
         "json_urls": [
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=e778793a-d1d7-4dd7-9f46-83a8ce283dcb&pa",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=2470&s=0&ref=https://www.danube.sa/en&ptid=6b05b7bf08",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=9065bc7aeb47c10e",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=fc2f73f1-151a-436c-9878-2240babda038&pa",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1827&s=0&ref=https://www.danube.sa/en&ptid=ab18dc903c",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=ec331a0952df4cb4",
           "https://www.danube.sa/en/store_selector"
         ],
         "all_products": [],
@@ -2024,29 +1994,29 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -2073,30 +2043,26 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
-          "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -2123,29 +2089,29 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
+          "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -2172,29 +2138,29 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -2221,29 +2187,26 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
-          "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
-          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
+          "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
-          "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch"
+          "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -2270,7 +2233,7 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
@@ -2284,15 +2247,15 @@
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -2319,21 +2282,21 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
@@ -2341,7 +2304,7 @@
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -2368,29 +2331,29 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
-          "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch"
+          "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -2435,28 +2398,28 @@
         ],
         "final_url": "https://www.tamimimarkets.com/search?q=goody%20peanut%20butter",
         "title": "Search | Tamimi Markets",
-        "page_start": "Categories Clear العربية Select store Sign in Themari deals Imported New releases Filters Clear Special On offer 4 Brand Any brand Goody 13 Package size 340g 2 4 x 20g 1 454g 6 510g 2 800g 2 Country Any country Canada 2 Greece 1 United States 6 South Africa 4 Most relevant Results for “goody pean",
+        "page_start": "Categories Clear العربية Select store Sign in Themari deals Imported New releases Filters Clear Special On offer 2 Brand Any brand Goody 13 Package size 340g 2 4 x 20g 1 454g 6 510g 2 800g 2 Country Any country Canada 2 Greece 1 United States 6 South Africa 4 Most relevant Results for “goody pean",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
-          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
+          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
-          "https://ac.cnstrc.com/recommendations/v1/pods/popular-searches?key=key_87HUpZO6lbVJRtwV&section=Search+Suggestions&num_results=5&fmt_options%5Bvariations_return",
           "https://ac.cnstrc.com/recommendations/v1/pods/popular-products?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=30&fmt_options%5Bvariations_return_type%5D=",
-          "https://ac.cnstrc.com/autocomplete/goody%20peanut%20butter?c=ciojs-client-2.94.1&key=key_87HUpZO6lbVJRtwV&i=ebbd0319-f02a-4653-bc01-f96e24519e57&s=1&us=V152&num",
-          "https://ac.cnstrc.com/v1/search/goody%20peanut%20butter?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bgroups_max_depth%"
+          "https://ac.cnstrc.com/recommendations/v1/pods/popular-searches?key=key_87HUpZO6lbVJRtwV&section=Search+Suggestions&num_results=5&fmt_options%5Bvariations_return",
+          "https://ac.cnstrc.com/v1/search/goody%20peanut%20butter?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bgroups_max_depth%",
+          "https://ac.cnstrc.com/autocomplete/goody%20peanut%20butter?c=ciojs-client-2.94.1&key=key_87HUpZO6lbVJRtwV&i=abce3766-1e17-4ff7-9faf-a3c795a282fa&s=1&us=V152&num"
         ],
         "all_products": [],
         "products_seen": 44,
@@ -2488,10 +2451,10 @@
         "status": 200,
         "final_url": "https://panda.sa/en/plp?search_key=goody+peanut+butter",
         "title": "Shop Goody peanut butter Online | Panda KSA",
-        "page_start": "Quick Delivery Express Delivery Scheduled Click & Collect Cards Store English Delivery Your address Welcome Login / Signup Shop Goody peanut butter Goody peanut butter 31 Products Found 43% Off 1 454 gm Goody Peanut Butter Cinnamon 454g Jams & Spreads 28 15.99 1 30% Off 1 510 gm Goody Peanut Bu",
+        "page_start": "Quick Delivery Express Delivery Scheduled Click & Collect Cards Store English Delivery Your address Welcome Login / Signup Shop Goody peanut butter Goody peanut butter 31 Products Found 43% Off 454 gm Goody Peanut Butter Cinnamon 454g Jams & Spreads 28 15.99 1 30% Off 510 gm Goody Peanut Butter",
         "json_urls": [
-          "https://panda.sa/api/interactions",
           "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
+          "https://panda.sa/api/interactions",
           "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
           "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
           "https://api.iconify.design/mdi.json?icons=cart%2Cheart-outline%2Cminus%2Cplus"
@@ -2536,12 +2499,17 @@
           [
             "Goody Natural Peanut Butter No Sugar Added 454g",
             33.99
+          ],
+          [
+            "Goody Butter Chicken Sauce 350g",
+            9.99
           ]
         ],
-        "products_seen": 39,
-        "relevant": 10,
+        "products_seen": 46,
+        "relevant": 11,
         "matches": 1,
         "sample_names": [
+          "Goody Butter Chicken Sauce 350g",
           "Goody Chunky Peanut Butter 800g",
           "Goody Natural Chocolate Peanut Butter 454g",
           "Goody Natural Peanut Butter No Sugar Added 454g",
@@ -2559,10 +2527,7 @@
       {
         "mode": "url",
         "url": "https://www.carrefourksa.com/mafsau/en/search?keyword=goody+peanut+butter",
-        "status": 403,
-        "final_url": "https://www.carrefourksa.com/mafsau/en/search?keyword=goody+peanut+butter",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en/search?\" on this server. Reference #18.66a71002.1798542586.1dae7f12 https://errors.edgesuite.net/18.66a71002.1798542586.1dae7f12",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en/search?keyword=goody+peanut+butter\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -2573,10 +2538,7 @@
       {
         "mode": "url",
         "url": "https://www.carrefourksa.com/mafsau/en/search?keyword=goody+melty+peanut+butter",
-        "status": 403,
-        "final_url": "https://www.carrefourksa.com/mafsau/en/search?keyword=goody+melty+peanut+butter",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en/search?\" on this server. Reference #18.6aa71002.1798542596.2581a382 https://errors.edgesuite.net/18.6aa71002.1798542596.2581a382",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en/search?keyword=goody+melty+peanut+butter\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -2587,10 +2549,7 @@
       {
         "mode": "url",
         "url": "https://www.carrefourksa.com/mafsau/en/search?keyword=goody+peanut+butter+no+sugar",
-        "status": 403,
-        "final_url": "https://www.carrefourksa.com/mafsau/en/search?keyword=goody+peanut+butter+no+sugar",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en/search?\" on this server. Reference #18.6aa71002.1798542605.25824eb9 https://errors.edgesuite.net/18.6aa71002.1798542605.25824eb9",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en/search?keyword=goody+peanut+butter+no+sugar\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -2601,10 +2560,7 @@
       {
         "mode": "url",
         "url": "https://www.carrefourksa.com/mafsau/en/search?keyword=goody+peanut",
-        "status": 403,
-        "final_url": "https://www.carrefourksa.com/mafsau/en/search?keyword=goody+peanut",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en/search?\" on this server. Reference #18.66a71002.1798542614.1db0b535 https://errors.edgesuite.net/18.66a71002.1798542614.1db0b535",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en/search?keyword=goody+peanut\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -2615,12 +2571,7 @@
       {
         "mode": "box",
         "url": "https://www.carrefourksa.com/mafsau/en",
-        "status": 403,
-        "inputs": [],
-        "error": "no search box found",
-        "final_url": "https://www.carrefourksa.com/mafsau/en",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en\" on this server. Reference #18.66a71002.1798542624.1db187aa https://errors.edgesuite.net/18.66a71002.1798542624.1db187aa",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -2636,18 +2587,16 @@
         "status": 200,
         "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=goody+peanut+butter",
         "title": "goody peanut butter | LuLu KSA",
-        "page_start": "HYPERMARKET MINUTES Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Peanut Butter (48) Laban (39) Body Cream & Moisturizers (37) Cookies (30) Unsalted Butter (32) View All Brand Activia (8) Afia (1) Al Alali (1) Al Batal (2) A",
+        "page_start": "HYPERMARKET MINUTES Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Peanut Butter (47) Laban (37) Body Cream & Moisturizers (37) Cookies (31) Unsalted Butter (32) View All Brand Activia (8) Afia (1) Al Alali (1) Al Batal (2) A",
         "json_urls": [
           "https://gcc.luluhypermarket.com/api/app-config?country=sa",
-          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
           "https://gcc.luluhypermarket.com/api/auth/session",
-          "https://gcc.luluhypermarket.com/api/client/v2/ffc/?options=%7B%22contentType%22%3A%22application%2Fjson%22%7D",
           "https://ph-analytics.luluhypermarket.com/e/",
           "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
           "https://ph-analytics.luluhypermarket.com/e/",
           "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
           "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
-          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17985426",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17986287",
           "https://ph-analytics.luluhypermarket.com/e/"
         ],
         "all_products": [
@@ -2729,14 +2678,14 @@
         "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Kashta New Arrival Chips in Bags Saving Pack Puffs Microwave Popcorn Popcorn Dried Fruits Massage Oil Ice Cream Sandwich Ice Cream Sticks Ice Cream Cones Cups & Tubs Croissant Cakes Fish & Sea Food M",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=335808796&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=670060568&appName=ninja-website&environment=default",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542665734&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798628806575&dep=2%2CPAGE_LOAD",
           "https://graphql.ananinja.com/graphql",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A11%3A07.065Z%2B0300&sent_at=2026-12-29T14%3A11%3A09."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T14%3A06%3A47.515Z%2B0300&sent_at=2026-12-30T14%3A06%3A49."
         ],
         "all_products": [
           [
@@ -2768,10 +2717,6 @@
             8.95
           ],
           [
-            "Goody Pasta Fettuccine - 450g",
-            6.95
-          ],
-          [
             "Goody Sliced Green Olive 240gm",
             9.95
           ],
@@ -2796,10 +2741,6 @@
             14.95
           ],
           [
-            "Goody Italian Dressing Large 425 ml",
-            13.95
-          ],
-          [
             "Goody Dressing Ranch 250 ml",
             9.95
           ],
@@ -2812,16 +2753,24 @@
             9.95
           ],
           [
+            "Goody Italian Dressing Large 425 ml",
+            13.95
+          ],
+          [
             "Goody Natural Sugar Cane Vinegar 980 ml",
             6.95
+          ],
+          [
+            "Goody French Dressing 250 ml",
+            9.95
           ],
           [
             "Goody Pasta Pipe Rings 450 gm",
             6.95
           ],
           [
-            "Goody French Dressing 250 ml",
-            9.95
+            "Goody Pasta Fusilli 450 gm",
+            6.95
           ],
           [
             "Goody Pasta Penne Lisce 450 gm",
@@ -2840,10 +2789,6 @@
             13.95
           ],
           [
-            "Goody Light Meat Tuna In Brine 185 gm",
-            9.95
-          ],
-          [
             "Goody Ranch Dressing Large 425ml",
             13.95
           ],
@@ -2853,10 +2798,6 @@
           ],
           [
             "Goody Pasta Ditalini Lisce 450 gm",
-            6.95
-          ],
-          [
-            "Goody Pasta Fusilli 450 gm",
             6.95
           ],
           [
@@ -2876,6 +2817,10 @@
             12.95
           ],
           [
+            "Goody Light Meat Tuna In Brine 185 gm",
+            9.95
+          ],
+          [
             "Goody Natural Sugar Cane Vinegar Tray 473 gm",
             3.95
           ],
@@ -2888,20 +2833,24 @@
             9.95
           ],
           [
+            "Goody Sauce Spicy Chipotle 250ml",
+            12.95
+          ],
+          [
             "Goody Light Meat Tuna With Chili 185 gm",
             9.95
           ],
           [
-            "Goody Sauce Spicy Chipotle 250ml",
-            12.95
+            "Goody Pasta Penne Rigate (No.31) 450 gm",
+            6.95
           ],
           [
             "Goody Corn Golden Kernel 150gm",
             5.95
           ]
         ],
-        "products_seen": 273,
-        "relevant": 69,
+        "products_seen": 268,
+        "relevant": 67,
         "matches": 0,
         "sample_names": [
           "Goody Break Crisps Chili Pineapple 20 gm",
@@ -2927,17 +2876,16 @@
         "status": 200,
         "final_url": "https://ananinja.com/sa/en/product/search?q=goody+melty+peanut+butter",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Kashta New Arrival Chips in Bags Saving Pack Puffs Microwave Popcorn Popcorn Mehbaj Baja Nuts Dried Fruits Massage Oil Ice Cream Sandwich Ice Cream Bars Ice Cream Sticks Ice Cream Cones Cups & Tubs C",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care ; 16.95 ; 22.95 Goody Creamy Peanut Butter 510 gm SPONSORED ; 7.95 ; 10.50 Goody Peanut Butter Bites Orginal 80 gm SPONSORED ; 7.95 ; 10.50 Goody Peanut Butter Bites Salted Caramel 80 gm S",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=642743233&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=285084291&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://graphql.ananinja.com/graphql",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542690565&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798628832422&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A11%3A31.567Z%2B0300&sent_at=2026-12-29T14%3A11%3A33."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T14%3A07%3A13.283Z%2B0300&sent_at=2026-12-30T14%3A07%3A15."
         ],
         "all_products": [
           [
@@ -2949,11 +2897,11 @@
             7.95
           ],
           [
-            "Goody Peanut Butter Bites Chocolate 80 gm",
+            "Goody Peanut Butter Bites Salted Caramel 80 gm",
             7.95
           ],
           [
-            "Goody Peanut Butter Bites Salted Caramel 80 gm",
+            "Goody Peanut Butter Bites Chocolate 80 gm",
             7.95
           ],
           [
@@ -2967,10 +2915,6 @@
           [
             "Goody Sliced Black Olive 240gm",
             8.95
-          ],
-          [
-            "Goody Pasta Fettuccine - 450g",
-            6.95
           ],
           [
             "Goody Sliced Green Olive 240gm",
@@ -2993,10 +2937,6 @@
             24.95
           ],
           [
-            "Goody Italian Dressing Large 425 ml",
-            13.95
-          ],
-          [
             "Goody Pasta Sauce Napoletana 420 gm",
             14.95
           ],
@@ -3017,16 +2957,24 @@
             9.95
           ],
           [
+            "Goody Italian Dressing Large 425 ml",
+            13.95
+          ],
+          [
             "Goody Natural Sugar Cane Vinegar 980 ml",
             6.95
+          ],
+          [
+            "Goody French Dressing 250 ml",
+            9.95
           ],
           [
             "Goody Pasta Pipe Rings 450 gm",
             6.95
           ],
           [
-            "Goody French Dressing 250 ml",
-            9.95
+            "Goody Pasta Fusilli 450 gm",
+            6.95
           ],
           [
             "Goody Pasta Penne Lisce 450 gm",
@@ -3045,10 +2993,6 @@
             13.95
           ],
           [
-            "Goody Light Meat Tuna In Brine 185 gm",
-            9.95
-          ],
-          [
             "Goody Ranch Dressing Large 425ml",
             13.95
           ],
@@ -3058,10 +3002,6 @@
           ],
           [
             "Goody Pasta Ditalini Lisce 450 gm",
-            6.95
-          ],
-          [
-            "Goody Pasta Fusilli 450 gm",
             6.95
           ],
           [
@@ -3075,6 +3015,10 @@
           [
             "Goody Grape Leaves Plain Stiffed 295gm",
             12.95
+          ],
+          [
+            "Goody Light Meat Tuna In Brine 185 gm",
+            9.95
           ],
           [
             "Goody Natural Sugar Cane Vinegar Tray 473 gm",
@@ -3093,16 +3037,20 @@
             9.95
           ],
           [
+            "Goody Pasta Penne Rigate (No.31) 450 gm",
+            6.95
+          ],
+          [
             "Goody Corn Golden Kernel 150gm",
             5.95
           ],
           [
-            "Goody Pasta Penne Rigate (No.31) 450 gm",
-            6.95
+            "Goody Grilled Olives With Cheese 230gm",
+            19.95
           ]
         ],
-        "products_seen": 289,
-        "relevant": 69,
+        "products_seen": 284,
+        "relevant": 67,
         "matches": 0,
         "sample_names": [
           "Goody Break Crisps Chili Pineapple 20 gm",
@@ -3132,13 +3080,13 @@
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=334953143&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=886597833&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542718494&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798628857775&dep=2%2CPAGE_LOAD",
           "https://graphql.ananinja.com/graphql",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A11%3A59.720Z%2B0300&sent_at=2026-12-29T14%3A12%3A01."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T14%3A07%3A38.432Z%2B0300&sent_at=2026-12-30T14%3A07%3A40."
         ],
         "all_products": [
           [
@@ -3150,11 +3098,11 @@
             7.95
           ],
           [
-            "Goody Peanut Butter Bites Chocolate 80 gm",
+            "Goody Peanut Butter Bites Salted Caramel 80 gm",
             7.95
           ],
           [
-            "Goody Peanut Butter Bites Salted Caramel 80 gm",
+            "Goody Peanut Butter Bites Chocolate 80 gm",
             7.95
           ],
           [
@@ -3176,10 +3124,6 @@
           [
             "Goody Sliced Black Olive 240gm",
             8.95
-          ],
-          [
-            "Goody Pasta Fettuccine - 450g",
-            6.95
           ],
           [
             "Goody Sliced Green Olive 240gm",
@@ -3222,20 +3166,12 @@
             12.95
           ],
           [
-            "Goody Italian Dressing Large 425 ml",
-            13.95
-          ],
-          [
             "Goody Pasta Sauce Napoletana 420 gm",
             14.95
           ],
           [
             "Goody Sauce Spicy Chipotle 250ml",
             12.95
-          ],
-          [
-            "Goody Corn Golden Kernel 150gm",
-            5.95
           ],
           [
             "Goody Natural Cider Vinegar 473 ml",
@@ -3246,11 +3182,23 @@
             9.95
           ],
           [
+            "Goody Italian Dressing Large 425 ml",
+            13.95
+          ],
+          [
+            "Goody Corn Golden Kernel 150gm",
+            5.95
+          ],
+          [
             "Goody Pasta Pipe Rings 450 gm",
             6.95
           ],
           [
             "Goody Pasta Elbow 450gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Fusilli 450 gm",
             6.95
           ],
           [
@@ -3270,15 +3218,7 @@
             6.95
           ],
           [
-            "Goody Light Meat Tuna In Brine 185 gm",
-            9.95
-          ],
-          [
             "Goody Pasta Ditalini Lisce 450 gm",
-            6.95
-          ],
-          [
-            "Goody Pasta Fusilli 450 gm",
             6.95
           ],
           [
@@ -3298,12 +3238,20 @@
             12.95
           ],
           [
+            "Goody Light Meat Tuna In Brine 185 gm",
+            9.95
+          ],
+          [
             "Goody Lite Mayonnaise 425 ml",
             24.95
+          ],
+          [
+            "Goody Whole Kernel Golden Corn 340 gm",
+            8.95
           ]
         ],
         "products_seen": 300,
-        "relevant": 69,
+        "relevant": 67,
         "matches": 0,
         "sample_names": [
           "Goody Break Crisps Chili Pineapple 20 gm",
@@ -3331,17 +3279,15 @@
         "title": "Ninja 🥷 🚀",
         "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Chips in Bags Microwave Popcorn Popcorn Dried Fruits Ice Cream Sandwich Ice Cream Sticks Ice Cream Cones Organic Chocolate & Candy Wafers & Waffles Chocolate Bars Cakes & Cookies Pantry Essentials Sp",
         "json_urls": [
-          "https://pixel-config.reddit.com/pixels/a2_i9aa3ncc9m4q/config",
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=26052898&appName=ninja-website&environment=default",
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542743296&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=775652442&appName=ninja-website&environment=default",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798628883115&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/event",
-          "https://graphql.ananinja.com/graphql",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A12%3A24.992Z%2B0300&sent_at=2026-12-29T14%3A12%3A26."
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T14%3A08%3A04.027Z%2B0300&sent_at=2026-12-30T14%3A08%3A06."
         ],
         "all_products": [
           [
@@ -3353,11 +3299,11 @@
             7.95
           ],
           [
-            "Goody Peanut Butter Bites Chocolate 80 gm",
+            "Goody Peanut Butter Bites Salted Caramel 80 gm",
             7.95
           ],
           [
-            "Goody Peanut Butter Bites Salted Caramel 80 gm",
+            "Goody Peanut Butter Bites Chocolate 80 gm",
             7.95
           ],
           [
@@ -3385,10 +3331,6 @@
             14.95
           ],
           [
-            "Goody Italian Dressing Large 425 ml",
-            13.95
-          ],
-          [
             "Goody Dressing Ranch 250 ml",
             9.95
           ],
@@ -3401,16 +3343,24 @@
             9.95
           ],
           [
+            "Goody Italian Dressing Large 425 ml",
+            13.95
+          ],
+          [
             "Goody Natural Sugar Cane Vinegar 980 ml",
             6.95
+          ],
+          [
+            "Goody French Dressing 250 ml",
+            9.95
           ],
           [
             "Goody Pasta Pipe Rings 450 gm",
             6.95
           ],
           [
-            "Goody French Dressing 250 ml",
-            9.95
+            "Goody Pasta Fusilli 450 gm",
+            6.95
           ],
           [
             "Goody Pasta Penne Lisce 450 gm",
@@ -3429,10 +3379,6 @@
             13.95
           ],
           [
-            "Goody Light Meat Tuna In Brine 185 gm",
-            9.95
-          ],
-          [
             "Goody Ranch Dressing Large 425ml",
             13.95
           ],
@@ -3442,10 +3388,6 @@
           ],
           [
             "Goody Pasta Ditalini Lisce 450 gm",
-            6.95
-          ],
-          [
-            "Goody Pasta Fusilli 450 gm",
             6.95
           ],
           [
@@ -3461,12 +3403,16 @@
             12.95
           ],
           [
-            "Goody Lite Mayonnaise 425 ml",
-            24.95
+            "Goody Light Meat Tuna In Brine 185 gm",
+            9.95
           ],
           [
             "Goody Natural Sugar Cane Vinegar Tray 473 gm",
             3.95
+          ],
+          [
+            "Goody Lite Mayonnaise 425 ml",
+            24.95
           ],
           [
             "Goody Whole Kernel Golden Corn 340 gm",
@@ -3477,20 +3423,20 @@
             9.95
           ],
           [
-            "Goody Light Meat Tuna With Chili 185 gm",
-            9.95
-          ],
-          [
             "Goody Sauce Spicy Chipotle 250ml",
             12.95
           ],
           [
-            "Goody Corn Golden Kernel 150gm",
-            5.95
+            "Goody Light Meat Tuna With Chili 185 gm",
+            9.95
           ],
           [
             "Goody Pasta Penne Rigate (No.31) 450 gm",
             6.95
+          ],
+          [
+            "Goody Corn Golden Kernel 150gm",
+            5.95
           ],
           [
             "Goody Pasta Farfalle 450 gm",
@@ -3505,8 +3451,8 @@
             6.95
           ]
         ],
-        "products_seen": 156,
-        "relevant": 69,
+        "products_seen": 153,
+        "relevant": 67,
         "matches": 0,
         "sample_names": [
           "Goody Break Crisps Chili Pineapple 20 gm",
@@ -3542,34 +3488,26 @@
         ],
         "final_url": "https://ananinja.com/sa/en/search?q=goody+peanut+butter&vertical=RETAIL",
         "title": "Ninja 🥷 🚀",
-        "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Kashta Best Offers New Arrival Chips in Bags Saving Pack Puffs Microwave Popcorn Popcorn Al-Bustan Dried Fruits Massage Oil Ice Cream Sticks Hint Flick Liger Cups & Tubs Croissant Cakes Fish & Sea Fo",
+        "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Kashta New Arrival Chips in Bags Saving Pack Puffs Microwave Popcorn Popcorn Dried Fruits Massage Oil Ice Cream Sandwich Ice Cream Sticks Ice Cream Cones Cups & Tubs Croissant Cakes Fish & Sea Food M",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=678654728&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=735576663&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542768751&dep=2%2CPAGE_LOAD",
-          "https://graphql.ananinja.com/graphql",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798628909872&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A12%3A50.064Z%2B0300&sent_at=2026-12-29T14%3A12%3A52.",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=678654728&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
-          "https://graphql.ananinja.com/graphql",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T14%3A08%3A30.574Z%2B0300&sent_at=2026-12-30T14%3A08%3A32.",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=735576663&appName=ninja-website&environment=default",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU5qZ3hPRFppTnpFdE5qRmtOeTAwWmpBNUxXSmxObUV0T0dNNFl6QTNaak15WVdFeQ%22%7D&cb=179",
+          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU9UQmxPVFZtWmpVdE4yVm1OUzAwTkRVekxXSm1ZVGN0TW1OaFlqZzNZbVEwTUdJMw%22%7D&cb=179",
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
+          "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql"
         ],
         "all_products": [
-          [
-            "Goody Natural Peanut Butter Orgminal 454 gm",
-            24.95
-          ],
-          [
-            "Goody Natural Peanut Butter No Added Sugmar 454 gm",
-            24.95
-          ],
           [
             "Goody Natural Peanut Butter Chocolate 454 gm",
             24.95
@@ -3583,32 +3521,16 @@
             7.95
           ],
           [
-            "Goody Peanut Butter Bites Chocolate 80 gm",
-            7.95
-          ],
-          [
             "Goody Peanut Butter Bites Salted Caramel 80 gm",
             7.95
           ],
           [
-            "Goody Peanut Butter Chunky 800 gm",
-            29.95
-          ],
-          [
-            "Goody Peanut Butter Cinnamon 454 gm",
-            24.95
-          ],
-          [
-            "Goody Pasta Fettuccine - 450g",
-            6.95
+            "Goody Peanut Butter Bites Chocolate 80 gm",
+            7.95
           ],
           [
             "Goody Whole Black Olive 240gm",
             9.95
-          ],
-          [
-            "Goody Mushrooms Pieces & Stems 200gm",
-            6.95
           ],
           [
             "Goody Sliced Black Olive 240gm",
@@ -3619,19 +3541,11 @@
             9.95
           ],
           [
+            "Goody Pasta Sauce Marinara 420 gm",
+            12.95
+          ],
+          [
             "Goody Sauce Smoked BBQ 250 ml",
-            13.95
-          ],
-          [
-            "Goody Pasta Sauce Rose 448 gm",
-            17.95
-          ],
-          [
-            "Goody Thousand Island Dressing 250 ml",
-            9.95
-          ],
-          [
-            "Goody Garlic Sriracha Mayonnaise 250 ml",
             13.95
           ],
           [
@@ -3639,92 +3553,124 @@
             16.95
           ],
           [
-            "Goody Mayonnaise Lite Jar 473 ml",
-            17.95
-          ],
-          [
-            "Goody Natural Sugar Cane Vinegar 980 ml",
-            6.95
-          ],
-          [
-            "Goody Natural Cider Vinegar 473 ml",
-            5.95
-          ],
-          [
-            "Goody Pasta Sauce White Alfredo 411 gm",
-            17.95
-          ],
-          [
-            "Goody Pasta Ditalini Rigate 450 gm",
-            6.95
-          ],
-          [
-            "Goody Mayonnaise Orginal Sqz 425 ml",
-            16.95
-          ],
-          [
-            "Goody Pasta Sauce Pesto Alfredo 411 gm",
-            16.95
-          ],
-          [
-            "Goody Lemon Mayonnaise 250 ml",
-            13.95
-          ],
-          [
-            "Goody Thousand Island Dressing Large 425 ml",
-            13.95
+            "Goody Lite Mayonnaise 946 ml",
+            24.95
           ],
           [
             "Goody Pasta Sauce Napoletana 420 gm",
             14.95
           ],
           [
-            "Goody Pasta Sauce Arrabbiata 420 gm",
-            12.95
-          ],
-          [
-            "Goody Pasta Penne Lisce 450 gm",
-            6.95
-          ],
-          [
-            "Goody Mayonnaise 473 ml",
-            18.95
-          ],
-          [
-            "Goody Pasta Ditalini Lisce 450 gm",
-            6.95
-          ],
-          [
-            "Goody Italian Dressing 250 ml",
+            "Goody Dressing Ranch 250 ml",
             9.95
           ],
           [
-            "Goody Ketchup 425 ml",
-            10.95
+            "Goody Natural Cider Vinegar 473 ml",
+            5.95
           ],
           [
-            "Goody Sauce Tartar 250 ml",
-            12.95
+            "Goody Thousand Island Dressing 250 ml",
+            9.95
+          ],
+          [
+            "Goody Italian Dressing Large 425 ml",
+            13.95
+          ],
+          [
+            "Goody Natural Sugar Cane Vinegar 980 ml",
+            6.95
+          ],
+          [
+            "Goody French Dressing 250 ml",
+            9.95
           ],
           [
             "Goody Pasta Pipe Rings 450 gm",
             6.95
           ],
           [
+            "Goody Pasta Fusilli 450 gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Penne Lisce 450 gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Ditalini Rigate 450 gm",
+            6.95
+          ],
+          [
+            "Goody Vermicelli Nest 250 gm",
+            6.95
+          ],
+          [
+            "Goody Garlic Mayonnaise 250 ml",
+            13.95
+          ],
+          [
             "Goody Ranch Dressing Large 425ml",
             13.95
           ],
           [
-            "Goody Dressing Ranch 250 ml",
+            "Goody Sauce Tartar 250 ml",
+            12.95
+          ],
+          [
+            "Goody Pasta Ditalini Lisce 450 gm",
+            6.95
+          ],
+          [
+            "Goody Microwavable Popcorn Butter Flavor 3 pcs 85 gm",
+            13.95
+          ],
+          [
+            "Goody Mushrooms Pieces And Stems 400 gm",
+            10.95
+          ],
+          [
+            "Goody Break Crisps Chili Pineapple 20 gm",
             9.95
           ],
           [
-            "Goody French Dressing 425 ml",
-            13.95
+            "Goody Grape Leaves Plain Stiffed 295gm",
+            12.95
+          ],
+          [
+            "Goody Light Meat Tuna In Brine 185 gm",
+            9.95
+          ],
+          [
+            "Goody Natural Sugar Cane Vinegar Tray 473 gm",
+            3.95
+          ],
+          [
+            "Goody Whole Kernel Golden Corn 340 gm",
+            8.95
+          ],
+          [
+            "Goody Break Popcorn Pops Caramel 70 gm",
+            9.95
+          ],
+          [
+            "Goody Sauce Spicy Chipotle 250ml",
+            12.95
+          ],
+          [
+            "Goody Light Meat Tuna With Chili 185 gm",
+            9.95
+          ],
+          [
+            "Goody Pasta Penne Rigate (No.31) 450 gm",
+            6.95
+          ],
+          [
+            "Goody Corn Golden Kernel 150gm",
+            5.95
           ]
         ],
-        "products_seen": 300,
-        "relevant": 100,
+        "products_seen": 268,
+        "relevant": 67,
         "matches": 0,
         "sample_names": [
           "Goody Break Crisps Chili Pineapple 20 gm",
@@ -3732,7 +3678,7 @@
           "Goody Break Popcorn Pops Caramel 70 gm",
           "Goody Break Popcorn Pops Dark Chocolate 70 gm",
           "Goody Break Popcorn Pops Ketchup 70 gm",
-          "Goody Break Popcorn Pops Sour Cream 70 gm",
+          "Goody Canned Fruit 237 gm",
           "Goody Chili Mayonnaise 250 ml",
           "Goody Chopped Tomatoes 400 gm",
           "Goody Corn Golden Kernel 150gm",
@@ -3740,8 +3686,8 @@
           "Goody Dressing Ranch 250 ml",
           "Goody Fava Beans Whole Regular 450 gm",
           "Goody French Dressing 250 ml",
-          "Goody French Dressing 425 ml",
-          "Goody Garlic Mayonnaise 250 ml"
+          "Goody Garlic Mayonnaise 250 ml",
+          "Goody Grape Leaves 960 gm"
         ]
       }
     ]
@@ -3757,10 +3703,10 @@
         "page_start": " My Account 0 Cart Departments عربى Al Shati, Jeddah Clear filters Refine By BigBag (8) Brands (1) Chefz (23) Departments (24) Doos (23) Hungerstation (24) Jahez (10) Jahez V2 (23) Mrsool (15) Mrsool V2 (23) Price  0.00 -  1.00  1.00 -  9.00  9.00 -  17.00  17.00 -  25.00  ",
         "json_urls": [
           "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
-          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=c3597ec8-8a0a-4ff3-8d6f-7b3969910b4b&pa",
-          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1604&s=0&ref=https://www.danube.sa/en/search&ptid=6b5",
-          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=3ddb2bfc5670ab53",
+          "https://gum.criteo.com/sid/json?origin=onetag&domain=danube.sa&sn=ChromeSyncframe&so=undefined&topUrl=www.danube.sa&ceid=9d49e745-bf44-457d-b0d2-aa1c9fa17cbe&pa",
+          "https://bam.nr-data.net/1/NRJS-60f97436de1ea8965cd?a=1120576348&sa=1&v=1.323.0&t=Unnamed%20Transaction&rst=1553&s=0&ref=https://www.danube.sa/en/search&ptid=fb1",
           "https://1d2iewlqad-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20vanilla%20JavaScript%20(lite)%203.27.0%3Binstantsearch.js%202.10.3%3BJS%2",
+          "https://bam.nr-data.net/browser/connect/2/d81bc572c4?a=34147115&v=1.325.1&s=ce94bb97c2fe9e47",
           "https://www.danube.sa/en/store_selector"
         ],
         "all_products": [
@@ -3784,29 +3730,29 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
-          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
+          "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -3833,29 +3779,28 @@
         "status": 200,
         "final_url": "https://www.tamimimarkets.com/",
         "title": "Tamimi Markets Online – Supermarket Delivery , Click & Collect in KSA",
-        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More . . Oats & Breakfast Shop now Weekly Offers This week's best deals Shop now Frozen & Pastry Shop now Ramadan Drinks Shop now De",
+        "page_start": "Categories العربية Select store Sign in Themari deals Imported New releases Winter Joy Treats and snacks for cooler evenings with family and friends. Explore More RAMADAN STAPLES Stock up now Spices & Soups Shop now Weekly Offers This week's best deals Shop now Kitchen & Servewar Shop now D",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://firebase.googleapis.com/v1alpha/projects/-/apps/1:857933532856:web:2149768b9cf65647592e4d/webConfig",
           "https://firebaseinstallations.googleapis.com/v1/projects/tamimi-markets-online/installations"
         ],
         "all_products": [],
-        "products_seen": 910,
+        "products_seen": 905,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -3900,31 +3845,31 @@
         ],
         "final_url": "https://www.tamimimarkets.com/search?q=Goody%20natural%20peanut%20butter%20no%20sugar",
         "title": "Search | Tamimi Markets",
-        "page_start": "Categories Clear العربية Select store Sign in Themari deals Imported New releases Filters Clear Special On offer 5 Brand Any brand Goody 10 Jif 3 Natureland 1 Peanut Butter & Co 2 Safeway 2 Skippy 2 Package size 16.3oz 2 16oz 2 250g 1 28oz 3 340g 2 454g 6 510g 2 800g 2 Country Any country Canada ",
+        "page_start": "Categories Clear العربية Select store Sign in Themari deals Imported New releases Filters Clear Special On offer 4 Brand Any brand Goody 10 Jif 3 Natureland 1 Peanut Butter & Co 2 Safeway 2 Skippy 2 Package size 16.3oz 2 16oz 2 250g 1 28oz 3 340g 2 454g 6 510g 2 800g 2 Country Any country Canada ",
         "json_urls": [
           "https://ac.cnstrc.com/browse/tm_code_dept/TM1?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
           "https://ac.cnstrc.com/recommendations/v1/pods/special-deals-for-you?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=10&fmt_options%5Bvariations_return_typ",
-          "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ac.cnstrc.com/browse/tm_code_dept/TM3?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=a",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/WebSyncServices/GetWebSyncData",
+          "https://ac.cnstrc.com/browse/brand/Pepsi?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_options%5Bvariations_return_type%5D=all&fm",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Recipe/GetAllRecipes",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
-          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Home/GetBanners",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/User/AddGuestUser",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Order/GetAllCartItemV2",
+          "https://ecomadmin.tamimimarkets.com/webmobileapi/api/AppVersion/Check?companyCode=TF01&appType=CUSTOMER&platform=WEB&version=1.0.0&lang=en",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/Brand/GetAllBrands",
           "https://ecomadmin.tamimimarkets.com/webmobileapi/api/activitylog/log/batch",
           "https://ac.cnstrc.com/recommendations/v1/pods/popular-searches?key=key_87HUpZO6lbVJRtwV&section=Search+Suggestions&num_results=5&fmt_options%5Bvariations_return",
           "https://ac.cnstrc.com/recommendations/v1/pods/popular-products?key=key_87HUpZO6lbVJRtwV&section=Products&num_results=30&fmt_options%5Bvariations_return_type%5D=",
-          "https://ac.cnstrc.com/autocomplete/Goody%20natural%20peanut%20butter%20no%20sugar?c=ciojs-client-2.94.1&key=key_87HUpZO6lbVJRtwV&i=0ec6e12e-4f33-49c6-be4b-44647",
+          "https://ac.cnstrc.com/autocomplete/Goody%20natural%20peanut%20butter%20no%20sugar?c=ciojs-client-2.94.1&key=key_87HUpZO6lbVJRtwV&i=ba3eaebe-1ea9-4b3f-a0d7-149d8",
           "https://ac.cnstrc.com/v1/search/Goody%20natural%20peanut%20butter%20no%20sugar?key=key_87HUpZO6lbVJRtwV&section=Products&page=1&num_results_per_page=10&fmt_opti"
         ],
         "all_products": [],
-        "products_seen": 72,
+        "products_seen": 68,
         "relevant": 0,
         "matches": 0,
         "sample_names": [
@@ -3957,8 +3902,8 @@
         "json_urls": [
           "https://bzrcdn.openai.com/pixel-config/v1/A3y875FCdy2jNxtyMDAMfK.json",
           "https://panda.sa/api/interactions",
-          "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
           "https://api.iconify.design/mdi.json?icons=domain%2Cfile-document-outline%2Cmap-marker%2Creceipt-text-outline%2Cwhatsapp",
+          "https://api.iconify.design/mynaui.json?icons=arrow-left%2Carrow-right",
           "https://api.iconify.design/mdi.json?icons=cart%2Cheart-outline%2Cminus%2Cplus"
         ],
         "all_products": [
@@ -3967,16 +3912,16 @@
             33.99
           ],
           [
-            "Goody Peanut Butter Cinnamon 454g",
-            15.99
-          ],
-          [
             "Goody Natural Peanut Butter Original 454g",
             33.99
           ],
           [
             "Goody Natural Chocolate Peanut Butter 454g",
             33.99
+          ],
+          [
+            "Goody Peanut Butter Cinnamon 454g",
+            15.99
           ],
           [
             "Goody Chunky Peanut Butter 800g",
@@ -4003,6 +3948,10 @@
             13.99
           ],
           [
+            "Goody Butter Chicken Sauce 350g",
+            9.99
+          ],
+          [
             "Goody Sugar Cane Vinegar 473g",
             3.99
           ],
@@ -4011,10 +3960,11 @@
             7.99
           ]
         ],
-        "products_seen": 40,
-        "relevant": 12,
+        "products_seen": 54,
+        "relevant": 13,
         "matches": 1,
         "sample_names": [
+          "Goody Butter Chicken Sauce 350g",
           "Goody Chunky Peanut Butter 800g",
           "Goody Natural Chocolate Peanut Butter 454g",
           "Goody Natural Peanut Butter No Sugar Added 454g",
@@ -4034,10 +3984,7 @@
       {
         "mode": "url",
         "url": "https://www.carrefourksa.com/mafsau/en/search?keyword=Goody+natural+peanut+butter+no+sugar",
-        "status": 403,
-        "final_url": "https://www.carrefourksa.com/mafsau/en/search?keyword=Goody+natural+peanut+butter+no+sugar",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en/search?\" on this server. Reference #18.66a71002.1798542895.1dc57034 https://errors.edgesuite.net/18.66a71002.1798542895.1dc57034",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en/search?keyword=Goody+natural+peanut+butter+no+sugar\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -4048,12 +3995,7 @@
       {
         "mode": "box",
         "url": "https://www.carrefourksa.com/mafsau/en",
-        "status": 403,
-        "inputs": [],
-        "error": "no search box found",
-        "final_url": "https://www.carrefourksa.com/mafsau/en",
-        "title": "Access Denied",
-        "page_start": "Access Denied You don't have permission to access \"http://www.carrefourksa.com/mafsau/en\" on this server. Reference #18.6aa71002.1798542904.259769c0 https://errors.edgesuite.net/18.6aa71002.1798542904.259769c0",
+        "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://www.carrefourksa.com/mafsau/en\", waiting until \"domcontentloaded\"\n",
         "json_urls": [],
         "all_products": [],
         "products_seen": 0,
@@ -4069,15 +4011,16 @@
         "status": 200,
         "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=Goody+natural+peanut+butter+no+sugar",
         "title": "Goody natural peanut butter | LuLu KSA",
-        "page_start": "HYPERMARKET MINUTES Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Permanent Colorants (57) Peanut Butter (45) Body Cream & Moisturizers (41) Laban (39) Still Water (20) View All Brand Acqua Panna (2) Activia (8) Al Alali (4)",
+        "page_start": "HYPERMARKET MINUTES Tomorrow Al Khaleej EN All Categories Grocery Fresh Food Electronics Home & Living Deals Filter Clear Filter Product Type Permanent Colorants (57) Peanut Butter (44) Body Cream & Moisturizers (41) Still Water (20) Laban (37) View All Brand Acqua Panna (2) Activia (8) Al Alali (4)",
         "json_urls": [
-          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
           "https://ph-analytics.luluhypermarket.com/e/",
           "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/client/list/?search_text=Goody+natural+peanut+butter+no+sugar&page_size=20",
           "https://ph-analytics.luluhypermarket.com/e/",
           "https://cloud.yellow.ai/api/plugin/bot-redirection?bot=x1656342799654",
           "https://r0.cloud.yellow.ai/api/plugin/bot-load-details?bot=x1772628437604",
-          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17985429",
+          "https://r0.cloud.yellow.ai/api/plugin/push-to-metrics?bot=x1772628437604&linkType=web&payload=[object%20Object]&source=yellowmessenger&subSource=null&_=17986291",
           "https://ph-analytics.luluhypermarket.com/e/"
         ],
         "all_products": [
@@ -4124,10 +4067,54 @@
           [
             "Goody Original Melty Peanut Butter Spread 454 g",
             28.8
+          ],
+          [
+            "Goody Creamy Peanut Butter 510 g",
+            23.65
+          ],
+          [
+            "Goody Chunky Peanut Butter 510 g",
+            23.65
+          ],
+          [
+            "Goody Chunky Peanut Butter 340 g",
+            16.4
+          ],
+          [
+            "Goody Creamy Peanut Butter 800 g",
+            32.7
+          ],
+          [
+            "Goody Chunky Peanut Butter 800 g",
+            32.7
+          ],
+          [
+            "Goody Break Original Flavor Peanut Butter Bites 80 g",
+            9.8
+          ],
+          [
+            "Goody Break Cocoa Flavor Peanut Butter Bites 80 g",
+            9.8
+          ],
+          [
+            "Goody Break Caramel Flavor Peanut Butter Bites 80 g",
+            9.8
+          ],
+          [
+            "Goody Cinnamon Peanut Butter Spread 454 g",
+            23.65
+          ],
+          [
+            "Goody Chia & Flaxseed Melty Peanut Butter Spread 454 g",
+            32.9
+          ],
+          [
+            "Goody Original Melty Peanut Butter Spread 454 g",
+            28.8
           ]
         ],
-        "products_seen": 31,
-        "relevant": 11,
+        "products_seen": 50,
+        "relevant": 22,
         "matches": 0,
         "sample_names": [
           "Goody Break Caramel Flavor Peanut Butter Bites 80 g",
@@ -4147,14 +4134,31 @@
         "mode": "box",
         "url": "https://gcc.luluhypermarket.com/en-sa",
         "status": 200,
-        "inputs": [],
-        "error": "no search box found",
-        "final_url": "https://gcc.luluhypermarket.com/en-sa/",
+        "inputs": [
+          [
+            "text",
+            "",
+            "header-v2-search",
+            "Search for",
+            "h-full w-full bg-transparent pe-v2-s ps-",
+            true
+          ]
+        ],
+        "final_url": "https://gcc.luluhypermarket.com/en-sa/list/?search_text=Goody+natural+peanut+butter+no+sugar",
         "title": "Attention Required! | Cloudflare",
         "page_start": "Sorry, you have been blocked You are unable to access luluhypermarket.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i",
         "json_urls": [
-          "https://gcc.luluhypermarket.com/api/auth/session",
-          "https://gcc.luluhypermarket.com/api/app-config?country=sa"
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://gcc.luluhypermarket.com/api/client/campaigns/offers/?placement=home_banner",
+          "https://gcc.luluhypermarket.com/api/yellow-chat?locale=sa",
+          "https://gcc.luluhypermarket.com/api/app-config?country=sa",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://gcc.luluhypermarket.com/api/client/campaigns/offers/?placement=home_banner",
+          "https://gcc.luluhypermarket.com/api/client/v2/ffc/?options=%7B%22contentType%22%3A%22application%2Fjson%22%7D",
+          "https://gcc.luluhypermarket.com/api/client/autocomplete/v2/?search_text=Goody+natural+peanut+butter+no+sugar&store_id=3734&locale=en&country=SA",
+          "https://ph-analytics.luluhypermarket.com/e/",
+          "https://gcc.luluhypermarket.com/api/client/autocomplete/v2/?search_text=Goody+natural+peanut+butter+no+sugar&store_id=3734&locale=en&country=SA"
         ],
         "all_products": [],
         "products_seen": 0,
@@ -4174,13 +4178,13 @@
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=828371308&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=8078849&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542963158&dep=2%2CPAGE_LOAD",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798629182056&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A16%3A04.794Z%2B0300&sent_at=2026-12-29T14%3A16%3A06.",
-          "https://graphql.ananinja.com/graphql"
+          "https://graphql.ananinja.com/graphql",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T14%3A13%3A02.686Z%2B0300&sent_at=2026-12-30T14%3A13%3A04."
         ],
         "all_products": [
           [
@@ -4204,11 +4208,11 @@
             7.95
           ],
           [
-            "Goody Peanut Butter Bites Chocolate 80 gm",
+            "Goody Peanut Butter Bites Salted Caramel 80 gm",
             7.95
           ],
           [
-            "Goody Peanut Butter Bites Salted Caramel 80 gm",
+            "Goody Peanut Butter Bites Chocolate 80 gm",
             7.95
           ],
           [
@@ -4222,10 +4226,6 @@
           [
             "Goody Sliced Green Olive 240gm",
             9.95
-          ],
-          [
-            "Goody Pasta Fettuccine - 450g",
-            6.95
           ],
           [
             "Goody Natural Cider Vinegar 473 ml",
@@ -4276,20 +4276,20 @@
             14.95
           ],
           [
-            "Goody Italian Dressing Large 425 ml",
-            13.95
-          ],
-          [
             "Goody Sauce Spicy Chipotle 250ml",
             12.95
           ],
           [
-            "Goody Corn Golden Kernel 150gm",
-            5.95
+            "Goody Italian Dressing Large 425 ml",
+            13.95
           ],
           [
             "Goody Thousand Island Dressing 250 ml",
             9.95
+          ],
+          [
+            "Goody Corn Golden Kernel 150gm",
+            5.95
           ],
           [
             "Goody Pasta Pipe Rings 450 gm",
@@ -4297,6 +4297,10 @@
           ],
           [
             "Goody Pasta Elbow 450gm",
+            6.95
+          ],
+          [
+            "Goody Pasta Fusilli 450 gm",
             6.95
           ],
           [
@@ -4316,15 +4320,7 @@
             6.95
           ],
           [
-            "Goody Light Meat Tuna In Brine 185 gm",
-            9.95
-          ],
-          [
             "Goody Pasta Ditalini Lisce 450 gm",
-            6.95
-          ],
-          [
-            "Goody Pasta Fusilli 450 gm",
             6.95
           ],
           [
@@ -4340,12 +4336,20 @@
             12.95
           ],
           [
+            "Goody Light Meat Tuna In Brine 185 gm",
+            9.95
+          ],
+          [
             "Goody Lite Mayonnaise 425 ml",
             24.95
+          ],
+          [
+            "Goody Whole Kernel Golden Corn 340 gm",
+            8.95
           ]
         ],
         "products_seen": 300,
-        "relevant": 68,
+        "relevant": 66,
         "matches": 0,
         "sample_names": [
           "Goody Break Crisps Chili Pineapple 20 gm",
@@ -4384,20 +4388,20 @@
         "page_start": "Delivery to: Select Address My Cart العربية KSA Register Grocery Restaurants Beauty Ninja Care All Best Offers Socks Rosary Chips in Bags Microwave Popcorn Popcorn Crackers & Pretzel Al-Bustan Seeds Dried Fruits Condoms Massage Oil Imported Bakery Sliced Bread Eggs Carpet & Furniture Cleansers Flo",
         "json_urls": [
           "https://graphql.ananinja.com/graphql",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=664244857&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=107058685&appName=ninja-website&environment=default",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798542988492&dep=2%2CPAGE_LOAD",
+          "https://ct.pinterest.com/user/?tid=2613964999201&cb=1798629207956&dep=2%2CPAGE_LOAD",
           "https://app.adjust.com/session",
-          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-29T14%3A16%3A29.537Z%2B0300&sent_at=2026-12-29T14%3A16%3A31.",
+          "https://app.adjust.com/attribution?app_token=b6oj3bkl2m80&environment=production&created_at=2026-12-30T14%3A13%3A28.773Z%2B0300&sent_at=2026-12-30T14%3A13%3A30.",
           "https://graphql.ananinja.com/graphql",
-          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=107058685&appName=ninja-website&environment=default",
+          "https://eu.app.unleash-hosted.com/euee0008/api/frontend?sessionId=664244857&appName=ninja-website&environment=default",
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
           "https://graphql.ananinja.com/graphql",
           "https://bzrcdn.openai.com/pixel-config/v1/C8o15pdeb2LrrzbTV9X9eb.json",
-          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPVpXRTVabVl6TXprdE56QTNOUzAwWTJRM0xUazBZVFl0WVRoaU1URTJPR016WTJaaQ%22%7D&cb=179",
+          "https://ct.pinterest.com/user/?tid=2613964999201&pd=%7B%22pin_unauth%22%3A%22dWlkPU56WTVaR05sTURZdFptRXdaQzAwT1RSbUxUZzBOVFF0T1dKbE1HSXdOVGs0TkRJMQ%22%7D&cb=179",
           "https://graphql.ananinja.com/graphql"
         ],
         "all_products": [
@@ -4486,12 +4490,12 @@
             13.95
           ],
           [
-            "Goody Pasta Sauce Rose 448 gm",
-            17.95
-          ],
-          [
             "Goody Thousand Island Dressing 250 ml",
             9.95
+          ],
+          [
+            "Goody Pasta Sauce Rose 448 gm",
+            17.95
           ],
           [
             "Goody Ketchup 425 ml",
@@ -4510,20 +4514,20 @@
             13.95
           ],
           [
-            "Goody Pasta Sauce Pesto 190 gm",
-            16.95
-          ],
-          [
-            "Goody Mayonnaise Lite Jar 473 ml",
-            17.95
-          ],
-          [
             "Goody Dressing Ranch 250 ml",
             9.95
           ],
           [
             "Goody Ranch Dressing Large 425ml",
             13.95
+          ],
+          [
+            "Goody Mayonnaise Lite Jar 473 ml",
+            17.95
+          ],
+          [
+            "Goody Pasta Sauce Pesto 190 gm",
+            16.95
           ],
           [
             "Goody Pasta Sauce White Alfredo 411 gm",
@@ -4554,16 +4558,16 @@
             13.95
           ],
           [
-            "Goody Thousand Island Dressing Large 425 ml",
+            "Goody Garlic Mayonnaise 250 ml",
             13.95
           ],
           [
-            "Goody Garlic Mayonnaise 250 ml",
+            "Goody Thousand Island Dressing Large 425 ml",
             13.95
           ]
         ],
         "products_seen": 300,
-        "relevant": 99,
+        "relevant": 97,
         "matches": 0,
         "sample_names": [
           "Goody Break Crisps Chili Pineapple 20 gm",
